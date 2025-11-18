@@ -460,12 +460,14 @@ echo '34,17,6' | perl -MList::Util=max -F"," -lane 'print max @F'
 ```
 
 Other modules must be installed before they can be used:
-<!-- I believe this could be done easily with python as well -->
+<!-- I believe this could be done easily with python as well 
 ```
 # HTTP::Server::Brick must be installed 
 # this serves the current folder to share data through the Web
 perl -MHTTP::Server::Brick -e '$s=HTTP::Server::Brick->new(port=>8000); $s->mount("/"=>{path=>"."}); $s->start'
+
 ```
+-->
 
 ### *In situ* edition of files with regular expressions (regexes)
 
