@@ -21,7 +21,7 @@ see for instance https://www.euronews.com/2026/10/26/swedish-government-blocks-c
 
 ![Privacy concerns for Web-based ChatGPT and Claude](/pics/publicEmployeesSweden2026.jpg)
 
-In science, some fear a careless user might tip off a scientific rival [^1]:
+In science, some fear a careless user might tip off a scientific rival[^1]:
 
 ![Could your chatbot tip off a scientific rival? It’s possible](/pics/10152026_news_trainingdatamining_pullingdata_online_turquoise.png)
 
