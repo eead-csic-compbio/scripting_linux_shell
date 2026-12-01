@@ -8,7 +8,7 @@ Let's submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f
 
 >"I am putting together a 30min session for young life sciences researchers on how to make responsible use of AI in their work, particularly when it comes to make research questions, sifting literature and producing code for data analysis and plotting figures. Can you provide some bullet points and URLs of original sources covering the following topics: privacy concerns for Web-based AI tools, tip off a scientific rival, local AI as an alternative, FOMO, peer review of unpublished manuscripts and thesis chapters, understanding source code, reproducible scripts and analyses, error checking, ethical concerns, acceptable policies in scientific journals, requirements by universities for Phd students and plagarism?"
 
-You can see it explicitely lists the key ideas I wanted to cover, I am disclosing both the prompt and the session URL and in exchange I get a pretty long document that ends with a recomendation:
+You can see it explicitely lists the key ideas I want to cover, I am disclosing both the prompt and the session URL and in exchange I get a pretty long document that ends with a recomendation:
 
 ```For a 30-minute slot, I’d structure it around three questions: what can I safely paste, how do I verify what comes back, and what do I have to declare.```
 
@@ -16,15 +16,12 @@ In the next sections we will visit these three points over and over, with some p
 
 ## Privacy
 
-
-
-Public admin: https://laadministracionaldia.inap.es/noticia.asp?id=1521047
-
-See for instance https://www.euronews.com/2026/10/26/swedish-government-blocks-chatgpt-and-claude-heres-why
+Currently (2026) public administrations and companies are concerned with employees exposing secrets to generative AI models,
+see for instance https://www.euronews.com/2026/10/26/swedish-government-blocks-chatgpt-and-claude-heres-why:
 
 ![Privacy concerns for Web-based ChatGPT and Claude](/pics/publicEmployeesSweden2026.jpg)
 
-https://doi.org/10.1126/science.zsukjxp
+In science, some fear a careless user might tip off a scientific rival [^1]:
 
 ![Could your chatbot tip off a scientific rival? It’s possible](/pics/10152026_news_trainingdatamining_pullingdata_online_turquoise.png)
 
@@ -136,8 +133,10 @@ https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
 
 ## References 
 
-<!--The statement was introduced in 1968[^1].-->
+[^1] Howarth T (2026) Could your chatbot tip off a scientific rival? It’s possible, researchers say. Science, https://doi.org/10.1126/science.zsukjxp
 
+
+<!--
 [^1] CSIC (2026)Decálogo IA. https://www.csic.es/es/decalogo-ia
 
 [^2] Plaza Navas MAnge (2026) La Inteligencia Artificial en el CSIC: Decálogo y Estrategia, dos documentos para una ciencia responsable. Enredadera: revista de la Red de Bibliotecas y Archivos del CSIC 43:21-25, https://doi.org/10.20350/digitalCSIC/18528
@@ -152,28 +151,13 @@ https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
 https://adia.udl.cat/ca/com-fer-anar-la-ia/professorat/normativa/
 
 https://www.exeter.ac.uk/about/strategies/enabling-ai/ai-for-researchers/
+-->
 
 
-
-
-
-The shebang interpreter directive is usually the first line on scripts. 
-It is used to tell the operating system which interpreter to use to parse the rest of the file.
-It takes the following form: ```#!interpreter [arguments]```
-
-These are portable shebangs for some scripting languages:
-```
-#!/usr/bin/env bash
-
-#!/usr/bin/env perl 
-
-#!/usr/bin/env python # most likely python3 in 2020
-
-#!/usr/bin/env Rscript
-```
 
 <!--
 https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta
 https://butlerscientifics.com/blog/paradoja-abundancia-intelectual-inteligencia-artificial
+https://laadministracionaldia.inap.es/noticia.asp?id=1521047
 
 -->
