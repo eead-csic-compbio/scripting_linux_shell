@@ -133,7 +133,7 @@ https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
 
 ## References 
 
-[^1] Howarth T (2026) Could your chatbot tip off a scientific rival? It’s possible, researchers say. Science, https://doi.org/10.1126/science.zsukjxp
+[^1]: Howarth T (2026) Could your chatbot tip off a scientific rival? It’s possible, researchers say. Science, https://doi.org/10.1126/science.zsukjxp
 
 
 <!--
