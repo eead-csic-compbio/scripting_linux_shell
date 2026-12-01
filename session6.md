@@ -17,20 +17,19 @@ In the next sections we will visit these three points over and over, with some p
 ## Privacy
 
 Currently (2026) public administrations and companies are concerned with employees exposing **private data and secrets** to generative AI models,
-see for 
-[instance](https://www.euronews.com/2026/10/26/swedish-government-blocks-chatgpt-and-claude-heres-why):
+see for instance[^1]:
 
 ![Privacy concerns for Web-based ChatGPT and Claude](/pics/publicEmployeesSweden2026.jpg)
 
-In science, some fear a careless user might tip off a scientific rival[^1]:
+In science, some fear a careless user might tip off a scientific rival[^2]:
 
 ![Could your chatbot tip off a scientific rival? It’s possible](/pics/10152026_news_trainingdatamining_pullingdata_online_turquoise.png)
 
 **Solution1:** Don't use real data in your prompts/agents, instead use similar public data. Export any produced code and run it locally with your own data.
 
-**Solution2:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^2]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^3].
+**Solution2:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^3]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^4].
 
-## FOMO
+## Fear of Missing Out (FOMO)
 
 https://www.linkedin.com/posts/ricardo-perez-garrido-a48320_la-sensaci%C3%B3n-es-probar-a-hacer-cosas-que-share-7524011787575513088-JKgL
 
@@ -133,11 +132,13 @@ https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
 
 ## References 
 
-[^1]: Howarth T (2026) Could your chatbot tip off a scientific rival? It’s possible, researchers say. Science, https://doi.org/10.1126/science.zsukjxp
+[^1]: Benton J (2026) Swedish government blocks ChatGPT and Claude. Here’s why. Euronews, https://www.euronews.com/2026/10/26/swedish-government-blocks-chatgpt-and-claude-heres-why
 
-[^2]: Mann T (2026) British fintech Revolut slashes AI coding costs 10x by cutting out Claude and going self-hosted. The Register, https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345
+[^2]: Howarth T (2026) Could your chatbot tip off a scientific rival? It’s possible, researchers say. Science, https://doi.org/10.1126/science.zsukjxp
 
-[^3]: Contreras-Moreira B (2026) Notas del II Congreso de la SEBiBC, https://bioinfoperl.blogspot.com/2026/11/notas-ii-congreso-sebibc.html
+[^3]: Mann T (2026) British fintech Revolut slashes AI coding costs 10x by cutting out Claude and going self-hosted. The Register, https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345
+
+[^4]: Contreras-Moreira B (2026) Notas del II Congreso de la SEBiBC, https://bioinfoperl.blogspot.com/2026/11/notas-ii-congreso-sebibc.html
 
 <!--
 [^1] CSIC (2026)Decálogo IA. https://www.csic.es/es/decalogo-ia
