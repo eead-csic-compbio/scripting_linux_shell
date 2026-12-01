@@ -1,0 +1,179 @@
+# Appendix: responsible use of generative AI in your research
+
+- [Privacy](#privacy)
+
+
+
+Let's submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
+
+>"I am putting together a 30min session for young life sciences researchers on how to make responsible use of AI in their work, particularly when it comes to make research questions, sifting literature and producing code for data analysis and plotting figures. Can you provide some bullet points and URLs of original sources covering the following topics: privacy concerns for Web-based AI tools, tip off a scientific rival, local AI as an alternative, FOMO, peer review of unpublished manuscripts and thesis chapters, understanding source code, reproducible scripts and analyses, error checking, ethical concerns, acceptable policies in scientific journals, requirements by universities for Phd students and plagarism?"
+
+You can see it explicitely lists the key ideas I wanted to cover, I am disclosing both the prompt and the session URL and in exchange I get a pretty long document that ends with a recomendation:
+
+```For a 30-minute slot, I’d structure it around three questions: what can I safely paste, how do I verify what comes back, and what do I have to declare.```
+
+In the next sections we will visit these three points over and over, with some practical tips. Before that, let's quickly review the main concerns I can think of.
+
+## Privacy
+
+
+
+Public admin: https://laadministracionaldia.inap.es/noticia.asp?id=1521047
+
+See for instance https://www.euronews.com/2026/10/26/swedish-government-blocks-chatgpt-and-claude-heres-why
+
+![Privacy concerns for Web-based ChatGPT and Claude](/pics/publicEmployeesSweden2026.jpg)
+
+https://doi.org/10.1126/science.zsukjxp
+
+![Could your chatbot tip off a scientific rival? It’s possible](/pics/10152026_news_trainingdatamining_pullingdata_online_turquoise.png)
+
+
+La IA local es más barata, privada y resuelve problemas de código 
+https://huggingface.co/zai-org/GLM-5.3
+https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345
+
+## FOMO
+
+https://www.linkedin.com/posts/ricardo-perez-garrido-a48320_la-sensaci%C3%B3n-es-probar-a-hacer-cosas-que-share-7524011787575513088-JKgL
+
+## Peer review
+
+https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
+![Use of LLMs in peer review](/pics/1795088332367.jpeg)
+
+## Bioinformatics
+
+IA removed the easy parts of bioinfo...
+https://www.linkedin.com/posts/rafael-j-puche-q-61a6162b_bioinformaertica-inteligenciaartificial-genaejmica-share-7521042384009367552-vsR3
+
+![IA automatized half of Bioinformatics](/pics/otraMitadTodo.jpeg)
+
+Unpopular bioinformatics take: your logs are now worth more than your code.
+
+AI now writes half the code for 42% of developers, up from 12% a year ago. Everyone now knows the work has shifted from producing to verifying.
+And bioinformatics is the worst field for that shift. Broken web code throws a 500. You find out.
+Broken bioinformatics code returns a count matrix. It can have the right shape, the right sample names, and plausible numbers, with an expression error on row 233. Nothing errors. Nothing turns red.
+
+You can verify by staring at the output. It takes forever, and you will still miss things.
+The only thing that recorded what the pipeline actually did, step by step, with context, is your log files.
+https://www.linkedin.com/posts/abdallah-meknas_unpopular-bioinformatics-take-your-logs-share-7523787284060659712-5OVg
+
+## Understand it
+
+![Do you check soure code?](/pics/photo_2026-11-26_10-32-51.jpg)
+
+## Error checking
+
+Ejemplos analisis rnaseq empresa, genes control
+
+ejemplos de código: prompt_ "how can I create a GFF file from a BED file with gene start, end and name?"
+
+
+
+## Ethics
+
+https://doi.org/10.1038/d41586-023-02980-0
+![Positive impacts AI](/pics/positivesAI.png)
+![Negative impacts AI](/pics/negativesAI.png)
+
+Como vamos a formar a las siguientes generaciones?
+https://youtu.be/6XYAhOSC6D0?si=O-GLLMdL3oKYrcOh&t=3183
+
+https://www.vktr.com/digital-workplace/my-phd-took-years-now-ai-can-do-parts-of-my-job-in-hours/
+![AI in research](/pics/AI-in-Scientific-Research.png)
+
+https://bioinfoperl.blogspot.com/2025/04/uso-aceptable-modelos-lenguaje-llm-iscb.html
+
+
+
+## A way forward 
+
+mensaje más importante de esta charla: comprueba todo lo que hace la IA
+aunque sea con ayuda de la IA
+Web-based -> record URLs of all Web session
+
+Recommendations for researchers:
+
+1. Understand that you remain ultimately responsible for scientific output.
+2. Use generative AI transparently.
+3. Pay particular attention to issues related to privacy, confidentiality and intellectual property rights when sharing sensitive or protected information with AI tools.
+4. Respect applicable national, EU and international legislation. In particular, the output produced by generative AI can be especially sensitive in relation to the protection of intellectual property rights and personal data.
+5. Continuously learn how to use generative AI tools properly to maximise their benefits, including by undertaking training.
+6. Assess critically any potential use of generative AI when evaluating funding proposals or undertaking peer review of research outputs. 
+
+ 
+Human accountability is non‑transferable: Accountability for scholarly content, evaluation, and editorial decisions cannot be delegated to AI systems. 
+AI may support, but must not replace, scholarly judgement: AI can assist clarity, efficiency, and exploration, but must not determine conclusions, evaluations, or decisions. 
+Transparency creates trust and confidence: Transparent declaration of AI builds trust and confidence, and removes ambiguity about how AI might have been used. 
+Confidentiality and data protection are mandatory: Manuscripts, peer review reports, and sensitive data must not be shared with unsecured or public AI systems, always in compliance with the applicable local laws. 
+
+
+### Research questions and and writing
+
+https://doi.org/10.1073/pnas.2611349123
+![SCIMUSE: generating interesting scientific ideas using knowledge graphs and LLMs](/pics/pnas.2611349123fig01.jpg)
+
+https://www.linkedin.com/posts/charlywargnier_google-just-automated-research-papers-share-7527402522781614080-vEwJ
+![PaperOrchestra](/pics/paperOrchestra.jpg)
+
+### Diagramas
+
+https://www.nature.com/articles/d41586-026-03513-1
+
+
+### Local IA models at CSIC
+
+As part of the [CientIA.CSIC](https://cientia.csic.es) programme there is a [LLM service](https://cientia.csic.es/servicios/llms) for CSIC users,
+which can be accessed at https://console.llm.iiia.es/login .
+
+### IA models at Forschungszentrum Jülich GmbH
+
+https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
+
+
+
+
+## References 
+
+<!--The statement was introduced in 1968[^1].-->
+
+[^1] CSIC (2026)Decálogo IA. https://www.csic.es/es/decalogo-ia
+
+[^2] Plaza Navas MAnge (2026) La Inteligencia Artificial en el CSIC: Decálogo y Estrategia, dos documentos para una ciencia responsable. Enredadera: revista de la Red de Bibliotecas y Archivos del CSIC 43:21-25, https://doi.org/10.20350/digitalCSIC/18528
+
+[^3] Zyphur MJ (2026) Responsible AI in Academic Research: A Competency Framework for Research Training. Instats Policy Series. https://doi.org/10.61700/t31oy23grr
+
+[^4] SprigerNature (2026) AI guidance for researchers, editors and reviewers. https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers
+
+[^5] Directorate-General for Research and Innovation (2026) Living guidelines on the responsible use of generative AI in research. https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf
+
+
+https://adia.udl.cat/ca/com-fer-anar-la-ia/professorat/normativa/
+
+https://www.exeter.ac.uk/about/strategies/enabling-ai/ai-for-researchers/
+
+
+
+
+
+The shebang interpreter directive is usually the first line on scripts. 
+It is used to tell the operating system which interpreter to use to parse the rest of the file.
+It takes the following form: ```#!interpreter [arguments]```
+
+These are portable shebangs for some scripting languages:
+```
+#!/usr/bin/env bash
+
+#!/usr/bin/env perl 
+
+#!/usr/bin/env python # most likely python3 in 2020
+
+#!/usr/bin/env Rscript
+```
+
+<!--
+https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta
+https://butlerscientifics.com/blog/paradoja-abundancia-intelectual-inteligencia-artificial
+
+-->
