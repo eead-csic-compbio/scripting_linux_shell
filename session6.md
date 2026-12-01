@@ -17,7 +17,8 @@ In the next sections we will visit these three points over and over, with some p
 ## Privacy
 
 Currently (2026) public administrations and companies are concerned with employees exposing **private data and secrets** to generative AI models,
-see for instance https://www.euronews.com/2026/10/26/swedish-government-blocks-chatgpt-and-claude-heres-why:
+see for 
+[instance](https://www.euronews.com/2026/10/26/swedish-government-blocks-chatgpt-and-claude-heres-why):
 
 ![Privacy concerns for Web-based ChatGPT and Claude](/pics/publicEmployeesSweden2026.jpg)
 
@@ -27,7 +28,7 @@ In science, some fear a careless user might tip off a scientific rival[^1]:
 
 **Solution1:** Don't use real data in your prompts/agents, instead use similar public data. Export any produced code and run it locally with your own data.
 
-**Solution2:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^2]. Note that some expert users reckon that open models are currently 1yr behind frontier, commercial ones.
+**Solution2:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^2]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^3].
 
 ## FOMO
 
