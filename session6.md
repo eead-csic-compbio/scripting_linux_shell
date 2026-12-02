@@ -3,7 +3,7 @@
 - [Privacy](#privacy)
     * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
     * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-at-csic-advanced)
-
+- [Ethics](#ethics)
 
 
 Let's submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
@@ -14,7 +14,7 @@ You can see it explicitely lists the key ideas I want to cover, I am disclosing 
 
 ```For a 30-minute slot, I’d structure it around three questions: what can I safely paste, how do I verify what comes back, and what do I have to declare.```
 
-In the next sections we will visit these three points over and over, with some practical tips. Before that, let's quickly review the main concerns I can think of.
+In the next sections we will revisit these points and the main concerns, with some practical tips and solutions. 
 
 ## Privacy
 
@@ -31,7 +31,7 @@ In science, some fear a careless user might tip off a scientific rival[^2]:
 
 **Solution2:** Don't use real data in your prompts/agents, instead use fake/public data. Export any produced code and run it locally with your own data.
 
-**Solution3:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^4]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^5].
+**Solution3:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^4]. Note that some reckon that open models are currently **1yr behind** frontier, commercial ones[^5].
 
 ### [HOWTO] set up your own Copilot basic account
 
@@ -42,6 +42,13 @@ If you are CSIC staff please follow the steps at <https://wiki-ibe.csic.es/es/In
 * **CientIA** offers generative AI models running on internal hardware with no cost to institutional CSIC users [^6]. Registration and documentation are available at https://console.llm.iiia.es . Supported models have an Open-AI compatible API and there are instructions to connect to coding tools such as Open Code (recomended), Claude Code, Codex or GitHub Copilot. We have also connected them successfully to agent pi. There is also a support group at https://saco.csic.es/call/c6hdd8f7
 
 * **Blablador** from JSC Forschungszentrum Jülich offers larger models and also some bioinformatics-specific one: https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access . There is a tutorial in Spanish at https://saco.csic.es/s/RaQYmjgEnwNGXtS?dir=/&editing=false&openfile=true
+
+## Ethics
+
+<!--
+peer review of unpublished manuscripts and thesis chapters, understanding source code, reproducible scripts and analyses, error checking, ethical concerns, acceptable policies in scientific journals, requirements by universities for Phd students and plagarism?"
+-->
+
 
 ## Peer review
 
@@ -91,6 +98,7 @@ https://www.vktr.com/digital-workplace/my-phd-took-years-now-ai-can-do-parts-of-
 
 https://bioinfoperl.blogspot.com/2025/04/uso-aceptable-modelos-lenguaje-llm-iscb.html
 
+https://lnkd.in/p/eyRP2VHV
 
 
 ## A way forward 
@@ -126,16 +134,6 @@ https://www.linkedin.com/posts/charlywargnier_google-just-automated-research-pap
 ### Diagramas
 
 https://www.nature.com/articles/d41586-026-03513-1
-
-
-### Local IA models at CSIC
-
-As part of the [CientIA.CSIC](https://cientia.csic.es) programme there is a [LLM service](https://cientia.csic.es/servicios/llms) for CSIC users,
-which can be accessed at https://console.llm.iiia.es/login .
-
-### IA models at Forschungszentrum Jülich GmbH
-
-https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
 
 
 
