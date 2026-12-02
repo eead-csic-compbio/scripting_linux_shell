@@ -25,13 +25,11 @@ In science, some fear a careless user might tip off a scientific rival[^2]:
 
 ![Could your chatbot tip off a scientific rival? It’s possible](/pics/10152026_news_trainingdatamining_pullingdata_online_turquoise.png)
 
-**Solution1:** Don't use real data in your prompts/agents, instead use similar public data. Export any produced code and run it locally with your own data.
+**Solution1:** Use a generative AI provider that keeps your data private and does not train on them. For instance, CSIC has an institutional license to Copilot basic [^4][^5].
 
-**Solution2:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^3]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^4].
+**Solution2:** Don't use real data in your prompts/agents, instead use fake/public data. Export any produced code and run it locally with your own data.
 
-## Fear of Missing Out (FOMO)
-
-https://www.linkedin.com/posts/ricardo-perez-garrido-a48320_la-sensaci%C3%B3n-es-probar-a-hacer-cosas-que-share-7524011787575513088-JKgL
+**Solution3:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^5]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^6].
 
 ## Peer review
 
@@ -136,9 +134,13 @@ https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
 
 [^2]: Howarth T (2026) Could your chatbot tip off a scientific rival? It’s possible, researchers say. Science, https://doi.org/10.1126/science.zsukjxp
 
-[^3]: Mann T (2026) British fintech Revolut slashes AI coding costs 10x by cutting out Claude and going self-hosted. The Register, https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345
+[^3]: Microsoft (2026) Protección de datos de empresa en Microsoft Copilot y Microsoft Copilot Chat. https://learn.microsoft.com/es-es/copilot/plan/enterprise-data-protection
 
-[^4]: Contreras-Moreira B (2026) Notas del II Congreso de la SEBiBC, https://bioinfoperl.blogspot.com/2026/11/notas-ii-congreso-sebibc.html
+[^4]: nstitut de Biologia Evolutiva (2025) Copilot, https://wiki-ibe.csic.es/es/Informatica/copilot
+
+[^5]: Mann T (2026) British fintech Revolut slashes AI coding costs 10x by cutting out Claude and going self-hosted. The Register, https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345
+
+[^6]: Contreras-Moreira B (2026) Notas del II Congreso de la SEBiBC, https://bioinfoperl.blogspot.com/2026/11/notas-ii-congreso-sebibc.html
 
 <!--
 [^1] CSIC (2026)Decálogo IA. https://www.csic.es/es/decalogo-ia
