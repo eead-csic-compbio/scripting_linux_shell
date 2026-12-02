@@ -31,6 +31,10 @@ In science, some fear a careless user might tip off a scientific rival[^2]:
 
 **Solution3:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^5]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^6].
 
+> How to set up your own Copilot basic account if you work at CSIC: [^4]
+
+> How to set up local models
+
 ## Peer review
 
 https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
