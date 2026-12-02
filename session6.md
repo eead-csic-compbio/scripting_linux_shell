@@ -25,7 +25,7 @@ In science, some fear a careless user might tip off a scientific rival[^2]:
 
 ![Could your chatbot tip off a scientific rival? It’s possible](/pics/10152026_news_trainingdatamining_pullingdata_online_turquoise.png)
 
-**Solution1:** Use a generative AI provider that keeps your data private and does not train on them. For instance, CSIC has an institutional license to Copilot basic [^4][^5].
+**Solution1:** Use a generative AI provider that keeps your data private and does not train on them. For instance, CSIC has an institutional license to Copilot basic [^4] [^5].
 
 **Solution2:** Don't use real data in your prompts/agents, instead use fake/public data. Export any produced code and run it locally with your own data.
 
