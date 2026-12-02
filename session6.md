@@ -136,7 +136,7 @@ https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
 
 [^3]: Microsoft (2026) Protección de datos de empresa en Microsoft Copilot y Microsoft Copilot Chat. https://learn.microsoft.com/es-es/copilot/plan/enterprise-data-protection
 
-[^4]: nstitut de Biologia Evolutiva (2025) Copilot, https://wiki-ibe.csic.es/es/Informatica/copilot
+[^4]: Instituto de Biología Evolutiva (2025) Copilot, https://wiki-ibe.csic.es/es/Informatica/copilot
 
 [^5]: Mann T (2026) British fintech Revolut slashes AI coding costs 10x by cutting out Claude and going self-hosted. The Register, https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345
 
