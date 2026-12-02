@@ -1,10 +1,10 @@
 # Appendix: responsible use of generative AI in your research
 
-- [1 Privacy](#privacy)
+- [1 Privacy](#1privacy)
     * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
     * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-at-csic-advanced)
-- [2 Ethics](#ethics)
-- [3 Disclosure](#disclosure)
+- [2 Ethics](#2ethics)
+- [3 Disclosure](#3disclosure)
 
 Let's submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
 
