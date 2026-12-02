@@ -1,8 +1,8 @@
 # Appendix: responsible use of generative AI in your research
 
 - [Privacy](#privacy)
-    * [HOWTO set up your own Copilot basic account at CSIC](#howto-set-up-your-own-copilot-basic-account-at-csic)
-    * [HOWTO run open AI models at CSIC (advanced)](#howto-run-open-ai-models-at-csic-advanced)
+    * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
+    * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-at-csic-advanced)
 
 
 
@@ -33,12 +33,23 @@ In science, some fear a careless user might tip off a scientific rival[^2]:
 
 **Solution3:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^4]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^5].
 
-### HOWTO set up your own Copilot basic account at CSIC
+### HOWTO set up your own Copilot basic account
 
-Follow the steps at [^6].
+If you are CSIC staff please follow the steps at <https://wiki-ibe.csic.es/es/Informatica/copilot>
 
-### HOWTO run open AI models at CSIC (advanced)
+### HOWTO run open AI models (advanced)
 
+**CientIA** offers generative AI models running on internal hardware with no cost to institutional CSIC users. 
+Registration and documentation are available at https://console.llm.iiia.es
+
+Supported models have an Open-AI compatible API and there are instructions to connect to coding tools such as
+Open Code (recomended), Claude Code, Codex or GitHub Copilot. We have also connected them successfully to agent pi.
+
+There is also a support group at https://saco.csic.es/call/c6hdd8f7
+
+Another alternative is **Blablador** from JSC Forschungszentrum Jülich: https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access
+
+There is a tutorial in Spanish at https://saco.csic.es/s/RaQYmjgEnwNGXtS?dir=/&editing=false&openfile=true
 
 ## Peer review
 
@@ -149,9 +160,7 @@ https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
 
 [^5]: Contreras-Moreira B (2026) Notas del II Congreso de la SEBiBC, https://bioinfoperl.blogspot.com/2026/11/notas-ii-congreso-sebibc.html
 
-[^6]: Instituto de Biología Evolutiva (2025) Copilot, https://wiki-ibe.csic.es/es/Informatica/copilot
-
-
+[^6]: Cerquides J (2026) Herramientas de IA para la Ciencia en el CSIC. Digital.CSIC, http://doi.org/10.20350/DIGITALCSIC/29019
 
 <!--
 [^1] CSIC (2026)Decálogo IA. https://www.csic.es/es/decalogo-ia
@@ -164,6 +173,7 @@ https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
 
 [^5] Directorate-General for Research and Innovation (2026) Living guidelines on the responsible use of generative AI in research. https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf
 
+Instituto de Biología Evolutiva (2025) Copilot, https://wiki-ibe.csic.es/es/Informatica/copilot
 
 https://adia.udl.cat/ca/com-fer-anar-la-ia/professorat/normativa/
 
