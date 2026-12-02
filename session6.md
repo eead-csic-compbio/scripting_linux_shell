@@ -1,6 +1,8 @@
 # Appendix: responsible use of generative AI in your research
 
 - [Privacy](#privacy)
+    * [HOWTO set up your own Copilot basic account at CSIC](#howto-set-up-your-own-copilot-basic-account-at-csic)
+    * [HOWTO run open AI models at CSIC (advanced)](#howto-run-open-ai-models-at-csic-advanced)
 
 
 
@@ -25,15 +27,18 @@ In science, some fear a careless user might tip off a scientific rival[^2]:
 
 ![Could your chatbot tip off a scientific rival? It’s possible](/pics/10152026_news_trainingdatamining_pullingdata_online_turquoise.png)
 
-**Solution1:** Use a generative AI provider that keeps your data private and does not train on them. For instance, CSIC has an institutional license to Copilot basic [^3][^4].
+**Solution1:** Use a generative AI provider that keeps your data private and does not train on them. For instance, CSIC has an institutional license to Copilot basic [^3].
 
 **Solution2:** Don't use real data in your prompts/agents, instead use fake/public data. Export any produced code and run it locally with your own data.
 
-**Solution3:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^5]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^6].
+**Solution3:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^4]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^5].
 
-> How to set up your own Copilot basic account if you work at CSIC: [^4]
+### HOWTO set up your own Copilot basic account at CSIC
 
-> How to set up local models
+Follow the steps at [^6].
+
+### HOWTO run open AI models at CSIC (advanced)
+
 
 ## Peer review
 
@@ -140,11 +145,13 @@ https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/
 
 [^3]: Microsoft (2026) Protección de datos de empresa en Microsoft Copilot y Microsoft Copilot Chat. https://learn.microsoft.com/es-es/copilot/plan/enterprise-data-protection
 
-[^4]: Instituto de Biología Evolutiva (2025) Copilot, https://wiki-ibe.csic.es/es/Informatica/copilot
+[^4]: Mann T (2026) British fintech Revolut slashes AI coding costs 10x by cutting out Claude and going self-hosted. The Register, https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345
 
-[^5]: Mann T (2026) British fintech Revolut slashes AI coding costs 10x by cutting out Claude and going self-hosted. The Register, https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345
+[^5]: Contreras-Moreira B (2026) Notas del II Congreso de la SEBiBC, https://bioinfoperl.blogspot.com/2026/11/notas-ii-congreso-sebibc.html
 
-[^6]: Contreras-Moreira B (2026) Notas del II Congreso de la SEBiBC, https://bioinfoperl.blogspot.com/2026/11/notas-ii-congreso-sebibc.html
+[^6]: Instituto de Biología Evolutiva (2025) Copilot, https://wiki-ibe.csic.es/es/Informatica/copilot
+
+
 
 <!--
 [^1] CSIC (2026)Decálogo IA. https://www.csic.es/es/decalogo-ia
