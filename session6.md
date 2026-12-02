@@ -33,11 +33,11 @@ In science, some fear a careless user might tip off a scientific rival[^2]:
 
 **Solution3:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^4]. Note that some expert users reckon that open models are currently **1yr behind** frontier, commercial ones[^5].
 
-### HOWTO set up your own Copilot basic account
+### [HOWTO] set up your own Copilot basic account
 
 If you are CSIC staff please follow the steps at <https://wiki-ibe.csic.es/es/Informatica/copilot>
 
-### HOWTO run open AI models (advanced)
+### [HOWTO] run open AI models (advanced)
 
 * **CientIA** offers generative AI models running on internal hardware with no cost to institutional CSIC users. Registration and documentation are available at https://console.llm.iiia.es . Supported models have an Open-AI compatible API and there are instructions to connect to coding tools such as Open Code (recomended), Claude Code, Codex or GitHub Copilot. We have also connected them successfully to agent pi. There is also a support group at https://saco.csic.es/call/c6hdd8f7
 
