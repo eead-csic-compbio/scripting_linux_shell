@@ -39,17 +39,9 @@ If you are CSIC staff please follow the steps at <https://wiki-ibe.csic.es/es/In
 
 ### HOWTO run open AI models (advanced)
 
-**CientIA** offers generative AI models running on internal hardware with no cost to institutional CSIC users. 
-Registration and documentation are available at https://console.llm.iiia.es
+* **CientIA** offers generative AI models running on internal hardware with no cost to institutional CSIC users. Registration and documentation are available at https://console.llm.iiia.es . Supported models have an Open-AI compatible API and there are instructions to connect to coding tools such as Open Code (recomended), Claude Code, Codex or GitHub Copilot. We have also connected them successfully to agent pi. There is also a support group at https://saco.csic.es/call/c6hdd8f7
 
-Supported models have an Open-AI compatible API and there are instructions to connect to coding tools such as
-Open Code (recomended), Claude Code, Codex or GitHub Copilot. We have also connected them successfully to agent pi.
-
-There is also a support group at https://saco.csic.es/call/c6hdd8f7
-
-Another alternative is **Blablador** from JSC Forschungszentrum Jülich: https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access
-
-There is a tutorial in Spanish at https://saco.csic.es/s/RaQYmjgEnwNGXtS?dir=/&editing=false&openfile=true
+* **Blablador** from JSC Forschungszentrum Jülich offers larger models and also some bioinformatics-specific one: https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access . There is a tutorial in Spanish at https://saco.csic.es/s/RaQYmjgEnwNGXtS?dir=/&editing=false&openfile=true
 
 ## Peer review
 
