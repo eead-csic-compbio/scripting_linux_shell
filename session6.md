@@ -1,10 +1,10 @@
 # Appendix: responsible use of generative AI in your research
 
-- [Privacy](#privacy)
+- [1 Privacy](#privacy)
     * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
     * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-at-csic-advanced)
-- [Ethics](#ethics)
-
+- [2 Ethics](#ethics)
+- [3 Disclosure](#disclosure)
 
 Let's submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
 
@@ -16,7 +16,7 @@ You can see it explicitely lists the key ideas I want to cover, I am disclosing 
 
 In the next sections we will revisit these points and the main concerns, with some practical tips and solutions. 
 
-## Privacy
+## 1 Privacy
 
 Currently (2026) public administrations and companies are concerned with employees exposing **private data and secrets** to generative AI models,
 see for instance[^1]:
@@ -43,7 +43,7 @@ If you are CSIC staff please follow the steps at <https://wiki-ibe.csic.es/es/In
 
 * **Blablador** from JSC Forschungszentrum Jülich offers larger models and also some bioinformatics-specific one: https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access . There is a tutorial in Spanish at https://saco.csic.es/s/RaQYmjgEnwNGXtS?dir=/&editing=false&openfile=true
 
-## Ethics
+## 2 Ethics
 
 <!--
 peer review of unpublished manuscripts and thesis chapters, understanding source code, reproducible scripts and analyses, error checking, ethical concerns, acceptable policies in scientific journals, requirements by universities for Phd students and plagarism?"
@@ -84,8 +84,6 @@ ejemplos de código: prompt_ "how can I create a GFF file from a BED file with g
 
 
 
-## Ethics
-
 https://doi.org/10.1038/d41586-023-02980-0
 ![Positive impacts AI](/pics/positivesAI.png)
 ![Negative impacts AI](/pics/negativesAI.png)
@@ -100,8 +98,6 @@ https://bioinfoperl.blogspot.com/2025/04/uso-aceptable-modelos-lenguaje-llm-iscb
 
 https://lnkd.in/p/eyRP2VHV
 
-
-## A way forward 
 
 mensaje más importante de esta charla: comprueba todo lo que hace la IA
 aunque sea con ayuda de la IA
@@ -135,6 +131,8 @@ https://www.linkedin.com/posts/charlywargnier_google-just-automated-research-pap
 
 https://www.nature.com/articles/d41586-026-03513-1
 
+
+## 3 Disclosure
 
 
 
