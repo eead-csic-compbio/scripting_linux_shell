@@ -5,9 +5,9 @@
     * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-advanced)
     * [Quiz](#quiz)
 - [2 Ethics (how do I verify what comes back)](#2ethics-how-do-i-verify-what-comes-back)
-- [3 Disclosure](#3disclosure)
+- [3 Transparency and reproducibility (what do I have to declare)](#3transparency-what-do-i-have-to-declare)
 
-Let's submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
+If I submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
 
 >"I am putting together a 30min session for young life sciences researchers on how to make responsible use of AI in their work, particularly when it comes to make research questions, sifting literature and producing code for data analysis and plotting figures. Can you provide some bullet points and URLs of original sources covering the following topics: privacy concerns for Web-based AI tools, tip off a scientific rival, local AI as an alternative, FOMO, peer review of unpublished manuscripts and thesis chapters, understanding source code, reproducible scripts and analyses, error checking, ethical concerns, acceptable policies in scientific journals, requirements by universities for Phd students and plagarism?"
 
@@ -70,15 +70,26 @@ Q2. In my research projects:
 
 ```
 [ ] A: I get to decide where privacy is important
-[ ] B: I must consider potential privacy issues and follow institutional guidelines
+[ ] B: I must consider privacy issues and follow institutional guidelines
 [ ] C: I can assume the data I got from a collaborator is safe to paste in a Web-based AI tool
 ```
 
 ## 2 Ethics (how do I verify what comes back)
 
 <!--
-peer review of unpublished manuscripts and thesis chapters, understanding source code, reproducible scripts and analyses, error checking, ethical concerns, acceptable policies in scientific journals, requirements by universities for Phd students and plagarism?"
+peer review of unpublished manuscripts and thesis chapters, 
+understanding source code, 
+reproducible scripts and analyses, 
+error checking, 
+acceptable policies in scientific journals, 
+requirements by universities for Phd students and plagarism?"
 -->
+
+Probably the most important sentence I have for you is: 
+
+> Check everything you get from a generative AI; you can use AI/agents for that, but you must use your own judgement.
+
+
 
 
 ## Peer review
@@ -130,9 +141,7 @@ https://bioinfoperl.blogspot.com/2025/04/uso-aceptable-modelos-lenguaje-llm-iscb
 https://lnkd.in/p/eyRP2VHV
 
 
-mensaje más importante de esta charla: comprueba todo lo que hace la IA
-aunque sea con ayuda de la IA
-Web-based -> record URLs of all Web session
+
 
 Recommendations for researchers:
 
@@ -163,7 +172,11 @@ https://www.linkedin.com/posts/charlywargnier_google-just-automated-research-pap
 https://www.nature.com/articles/d41586-026-03513-1
 
 
-## 3 Disclosure
+## 3 Transparency and reproducibility (what do I have to declare)
+
+
+Save the code
+Web-based -> record URLs of all Web session
 
 
 
