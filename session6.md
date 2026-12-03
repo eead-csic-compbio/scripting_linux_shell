@@ -197,7 +197,7 @@ Web-based -> record URLs of all Web session
 
 [^6]: Cerquides J (2026) Herramientas de IA para la Ciencia en el CSIC. Digital.CSIC, http://doi.org/10.20350/DIGITALCSIC/29019
 
-[^7] TurnItIn (2026) How can AI be used in education? https://www.turnitin.com/resources/topics/ai-in-education
+[^7]: TurnItIn (2026) How can AI be used in education? https://www.turnitin.com/resources/topics/ai-in-education
 
 [^8]: Boddapati A (2026) The Bioinformatician, Before and After AI. Medium, https://medium.com/@arunbodd/the-bioinformatician-before-and-after-ai-01fa91bdcda2
 
