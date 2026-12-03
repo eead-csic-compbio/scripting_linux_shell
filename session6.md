@@ -1,6 +1,6 @@
 # Appendix: responsible use of generative AI in your research
 
-- [1 Privacy](#1privacy)
+- [1 Privacy (what can I safely paste)](#1privacy-what-can-I-safely-paste)
     * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
     * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-at-csic-advanced)
 - [2 Ethics](#2ethics)
@@ -10,38 +10,50 @@ Let's submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f
 
 >"I am putting together a 30min session for young life sciences researchers on how to make responsible use of AI in their work, particularly when it comes to make research questions, sifting literature and producing code for data analysis and plotting figures. Can you provide some bullet points and URLs of original sources covering the following topics: privacy concerns for Web-based AI tools, tip off a scientific rival, local AI as an alternative, FOMO, peer review of unpublished manuscripts and thesis chapters, understanding source code, reproducible scripts and analyses, error checking, ethical concerns, acceptable policies in scientific journals, requirements by universities for Phd students and plagarism?"
 
-You can see it explicitely lists the key ideas I want to cover, I am disclosing both the prompt and the session URL and in exchange I get a pretty long document that ends with a recomendation:
+You can see it explicitly lists the key ideas I want to cover, I am disclosing both the prompt and the session URL
+and in exchange I get a pretty long document that ends with a recommendation:
 
 ```For a 30-minute slot, I’d structure it around three questions: what can I safely paste, how do I verify what comes back, and what do I have to declare.```
 
 In the next sections we will revisit these points and the main concerns, with some practical tips and solutions. 
 
-## 1 Privacy
+## 1 Privacy (what can I safely paste)
 
-Currently (2026) public administrations and companies are concerned with employees exposing **private data and secrets** to generative AI models,
-see for instance[^1]:
+Recently (2026) some public administrations and companies have been concerned with employees exposing 
+**private data and secrets** to generative AI models, see for instance[^1]:
 
 ![Privacy concerns for Web-based ChatGPT and Claude](/pics/publicEmployeesSweden2026.jpg)
 
 In science, some fear a careless user might tip off a scientific rival[^2]:
 
-![Could your chatbot tip off a scientific rival? It’s possible](/pics/10152026_news_trainingdatamining_pullingdata_online_turquoise.png)
+![Could your chatbot tip off a scientific rival](/pics/10152026_news_trainingdatamining_pullingdata_online_turquoise.png)
 
-**Solution1:** Use a generative AI provider that keeps your data private and does not train on them. For instance, CSIC has an institutional license to Copilot basic [^3].
+**Solution1:** Use a generative AI provider that keeps your data private and does not train on them. 
+For instance, CSIC has an institutional license to Copilot basic [^3].
 
-**Solution2:** Don't use real data in your prompts/agents, instead use fake/public data. Export any produced code and run it locally with your own data.
+**Solution2 (advanced):** Don't use real data in your prompts/agents, instead use fake/public data. 
+Export any produced code and run it locally with your own data.
 
-**Solution3:** Use trusted local AI models, as opposed to Web-based ones; some companies are embracing them and saving money[^4]. Note that some reckon that open models are currently **1yr behind** frontier, commercial ones[^5].
+**Solution3 (advanced):** Use trusted local AI models, as opposed to Web-based ones; 
+some companies are embracing them and saving money[^4]. 
+Note that some reckon that open models are currently **1yr behind** frontier, commercial ones[^5].
 
 ### [HOWTO] set up your own Copilot basic account
 
-If you are CSIC staff please follow the steps at <https://wiki-ibe.csic.es/es/Informatica/copilot>
+If you are CSIC staff follow the steps at <https://wiki-ibe.csic.es/es/Informatica/copilot>
 
 ### [HOWTO] run open AI models (advanced)
 
-* **CientIA** offers generative AI models running on internal hardware with no cost to institutional CSIC users [^6]. Registration and documentation are available at https://console.llm.iiia.es . Supported models have an Open-AI compatible API and there are instructions to connect to coding tools such as Open Code (recomended), Claude Code, Codex or GitHub Copilot. We have also connected them successfully to agent pi. There is also a support group at https://saco.csic.es/call/c6hdd8f7
+* **CientIA** offers generative AI models running on internal hardware with no cost to institutional CSIC users [^6]. 
+Registration and documentation are available at https://console.llm.iiia.es . 
+Supported models have an Open-AI compatible API and there are instructions to connect to coding tools such as 
+Open Code (recomended), Claude Code, Codex or GitHub Copilot. 
+We have also connected them successfully to agent pi. 
+There is also a support group at https://saco.csic.es/call/c6hdd8f7
 
-* **Blablador** from JSC Forschungszentrum Jülich offers larger models and also some bioinformatics-specific one: https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access . There is a tutorial in Spanish at https://saco.csic.es/s/RaQYmjgEnwNGXtS?dir=/&editing=false&openfile=true
+* **Blablador** from Forschungszentrum Jülich offers larger models and also some bioinformatics-specific one: 
+https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access . 
+There is a tutorial in Spanish at https://saco.csic.es/s/RaQYmjgEnwNGXtS?dir=/&editing=false&openfile=true
 
 ## 2 Ethics
 
