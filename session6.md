@@ -14,8 +14,7 @@ Let's submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f
 You can see it explicitly lists the key ideas I want to cover, I am disclosing both the prompt and the session URL
 and in exchange I get a pretty long document that ends with a recommendation:
 
-```For a 30-minute slot, I’d structure it around three questions: what can I safely paste, 
-how do I verify what comes back, and what do I have to declare.```
+```For a 30-minute slot, I’d structure it around three questions: what can I safely paste, how do I verify what comes back, and what do I have to declare.```
 
 In the next sections we will revisit these points and the main concerns, with some practical tips and solutions. 
 
