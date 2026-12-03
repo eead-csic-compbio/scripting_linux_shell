@@ -109,7 +109,7 @@ These companies usually provide customers with
  * a very attractive report with all kinds of plots and tables
  
 In our experience, mostly in RNA-seq experiments, the report will look very professional but 
-will generally contain significant errors that are only discovered upon partial analyses of the raw data.
+will generally contain significant errors that are only discovered upon partial re-analysis.
 The last issue that comes to my mind is an example where all genes with multiple isoforms had null expression values,
 but otherwise the plots had the right shapes, the right sample names, and plausible numbers.
 
