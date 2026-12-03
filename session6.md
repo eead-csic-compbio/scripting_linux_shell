@@ -2,7 +2,7 @@
 
 - [1 Privacy (what can I safely paste)](#1privacy-what-can-i-safely-paste)
     * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
-    * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-at-csic-advanced)
+    * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-advanced)
     * [Quiz](#quiz)
 - [2 Ethics (how do I verify what comes back)](#2ethics-how-do-i-verify-what-comes-back)
 - [3 Disclosure](#3disclosure)
