@@ -123,7 +123,7 @@ I said "to some extent" because not even bioinformaticians check every line of c
 
 **Solution4:** Use your domain knowledge to check code produced by AI. For instance, 
 if you ask for code to convert a GFF file to BED format, check that the produced genomic 
-coordinates are 0-based. See also **Solution2**.
+coordinates are 0-based [^10]. See also **Solution2**.
 
 **Solution5:** Always check the references (authors, names, URLs) of papers/resources in response to your prompts.
 
@@ -212,7 +212,7 @@ Web-based -> record URLs of all Web session
 
 [^9]: Meknas A (2026) Unpopular bioinformatics take: your logs are now worth more than your code. LinkedIn, https://www.linkedin.com/posts/abdallah-meknas_unpopular-bioinformatics-take-your-logs-share-7523787284060659712-5OVg
 
-
+[^10]: Shivhare A (2026) GFF3 vs. GTF vs. BED: Genome Annotation Formats Explained Simply. Purna, https://purna.ai/blog/gff3-vs-gtf-vs-bed-genome-annotation-formats/
 
 <!--
 [^8]: Akbashev A (2026) The era of AI-written, AI-peer-reviewed papers. https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
