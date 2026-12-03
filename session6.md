@@ -105,8 +105,8 @@ ensuring reproducibility [^8][^9]:
 In fact this predates the arrival of AI to mainstream bioinformatics. 
 For over a decade in our institute we have been outsourcing DNA sequencing experiments to external companies.
 These companies usually provide customers with 
- i) the raw data 
- ii) a very attractive report with all kinds of plots and tables
+ * the raw data files
+ * a very attractive report with all kinds of plots and tables
  
 In our experience, mostly in RNA-seq experiments, the report will look very professional but 
 will generally contain significant errors that are only discovered upon partial analyses of the raw data.
