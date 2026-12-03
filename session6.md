@@ -60,15 +60,19 @@ There is a tutorial in Spanish at https://saco.csic.es/s/RaQYmjgEnwNGXtS?dir=/&e
 
 Q1. While completing a work-related task at home:
 
-``[ ] A: I don't need to worry about privacy because I am not at work
- [ ] B: It is safe to paste my code/thesis in Claude
- [ ] C: I can paste private data in a properly-licensed Web-based AI tool```
+```
+[ ] A: I don't need to worry about privacy because I am not at work
+[ ] B: It is safe to paste my code/thesis in Claude
+[ ] C: I can paste private data in a properly-licensed Web-based AI tool
+```
 
 Q2. In my research projects:
 
-```[ ] A: I get to decide where privacy is important
- [ ] B: I must consider potential privacy issues and follow institutional guidelines
- [ ] C: I can assume the data I got from a collaborator is safe to paste in a Web-based AI tool```
+```
+[ ] A: I get to decide where privacy is important
+[ ] B: I must consider potential privacy issues and follow institutional guidelines
+[ ] C: I can assume the data I got from a collaborator is safe to paste in a Web-based AI tool
+```
 
 ## 2 Ethics (how do I verify what comes back)
 
