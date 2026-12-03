@@ -128,7 +128,9 @@ coordinates are 0-based [^10]. See also **Solution2**.
 **Solution5:** Always check the references (authors, names, URLs) of papers/resources in response to your prompts.
 
 **Solution6:** Instead of asking for a ready made figure, use your prompt to list the required steps and 
-the source code in your preferred language (R, python, etc) to produce the figure out of your own data file.
+the source code in your preferred language (R, python, etc) to produce the figure out of your own data file. 
+This can also be done for diagrams based on your own sketches [^11].
+This ensures reproducibility and allow you to customize and own your figures.
 
 
 
@@ -179,9 +181,6 @@ https://doi.org/10.1073/pnas.2611349123
 https://www.linkedin.com/posts/charlywargnier_google-just-automated-research-papers-share-7527402522781614080-vEwJ
 ![PaperOrchestra](/pics/paperOrchestra.jpg)
 
-### Diagramas
-
-https://www.nature.com/articles/d41586-026-03513-1
 
 
 ## 3 Transparency and reproducibility (what do I have to declare)
@@ -213,6 +212,8 @@ Web-based -> record URLs of all Web session
 [^9]: Meknas A (2026) Unpopular bioinformatics take: your logs are now worth more than your code. LinkedIn, https://www.linkedin.com/posts/abdallah-meknas_unpopular-bioinformatics-take-your-logs-share-7523787284060659712-5OVg
 
 [^10]: Shivhare A (2026) GFF3 vs. GTF vs. BED: Genome Annotation Formats Explained Simply. Purna, https://purna.ai/blog/gff3-vs-gtf-vs-bed-genome-annotation-formats/
+
+[^11]: Aydemir E (2026) From sketch to publication-ready flowchart: how AI tools can bridge the gap. Nature, https://doi.org/10.1038/d41586-026-03513-1
 
 <!--
 [^8]: Akbashev A (2026) The era of AI-written, AI-peer-reviewed papers. https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
