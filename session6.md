@@ -1,9 +1,10 @@
 # Appendix: responsible use of generative AI in your research
 
-- [1 Privacy (what can I safely paste)](#1privacy-what-can-I-safely-paste)
+- [1 Privacy (what can I safely paste)](#1privacy-what-can-i-safely-paste)
     * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
     * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-at-csic-advanced)
-- [2 Ethics](#2ethics)
+    * [Quiz](#quiz)
+- [2 Ethics (how do I verify what comes back)](#2ethics-how-do-i-verify-what-comes-back)
 - [3 Disclosure](#3disclosure)
 
 Let's submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
@@ -13,7 +14,8 @@ Let's submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f
 You can see it explicitly lists the key ideas I want to cover, I am disclosing both the prompt and the session URL
 and in exchange I get a pretty long document that ends with a recommendation:
 
-```For a 30-minute slot, I’d structure it around three questions: what can I safely paste, how do I verify what comes back, and what do I have to declare.```
+```For a 30-minute slot, I’d structure it around three questions: what can I safely paste, 
+how do I verify what comes back, and what do I have to declare.```
 
 In the next sections we will revisit these points and the main concerns, with some practical tips and solutions. 
 
@@ -55,7 +57,15 @@ There is also a support group at https://saco.csic.es/call/c6hdd8f7
 https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access . 
 There is a tutorial in Spanish at https://saco.csic.es/s/RaQYmjgEnwNGXtS?dir=/&editing=false&openfile=true
 
-## 2 Ethics
+### Quiz
+
+While completing a work-related task at home:
+
+[ ] A: I don't need to worry about privacy because I am not at work
+[ ] B: It is safe to paste my code/thesis snippet in Claude
+[ ] C: I should not paste any private data in a Web-based AI tool, even if I am at home
+
+## 2 Ethics (how do I verify what comes back)
 
 <!--
 peer review of unpublished manuscripts and thesis chapters, understanding source code, reproducible scripts and analyses, error checking, ethical concerns, acceptable policies in scientific journals, requirements by universities for Phd students and plagarism?"
