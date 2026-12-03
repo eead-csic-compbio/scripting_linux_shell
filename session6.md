@@ -96,42 +96,44 @@ and survive the FOMO (fear of missing out) of the AI revolution [^7]:
 ![TurnItIn](/pics/reactive-integration.png)
 
 More than ever our role is to verify and validate the outputs in our projects.
-For instance, in bioinformatics we are now spending less time writing code and more time verifying it [^8][^9]:
+For instance, in bioinformatics we are now spending less time writing code and more time 
+doing validation and benchmarks; the work is shifting from coding to verifying while 
+ensuring reproducibility [^8][^9]:
 
 ![Bioinformatics after AI](/pics/beforeAfter.png)
 
-### Peer review
+In fact this predates the arrival of AI to mainstream bioinformatics. 
+For over a decade in our institute we have been outsourcing DNA sequencing experiments to external companies.
+These companies usually provide customers with i) the raw data and ii) a very attractive report
+with all kinds of plots and tables. 
+In our experience, mostly in RNA-seq experiments, the report will look very professional but 
+will generally contain significant errors that are only discovered upon partial analyses of the raw data.
+The last issue that comes to my mind is an example where all genes with multiple isoforms had null expression values,
+but otherwise the plots had the right shapes, the right sample names, and plausible numbers.
 
-https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
-![Use of LLMs in peer review](/pics/1795088332367.jpeg)
+In other words, these reports were black boxes that we had to verify ourselves.
+It is the same with AI: you have to check everything it produces, 
+and you have to, to some extent, understand the code and plots it generates.
+I say "to some extent" because not even bioinformaticians check every line of code [^5]:
 
-## Bioinformatics
+![Do you check soure code?](/pics/photo_2026-11-26_10-32-51.jpg)
 
-Unpopular bioinformatics take: your logs are now worth more than your code.
+**Solution4:** Use your domain knowledge to check code produced by AI. For instance, 
+if you ask for code to convert a GFF file to BED format, check that the produced genomic 
+coordinates are 0-based. See also **Solution2**.
 
-AI now writes half the code for 42% of developers, up from 12% a year ago. Everyone now knows the work has shifted from producing to verifying.
-And bioinformatics is the worst field for that shift. Broken web code throws a 500. You find out.
-Broken bioinformatics code returns a count matrix. It can have the right shape, the right sample names, and plausible numbers, with an expression error on row 233. Nothing errors. Nothing turns red.
+**Solution5:** Always check the references (authors, names, URLs) of papers/resources in response to your prompts.
 
-You can verify by staring at the output. It takes forever, and you will still miss things.
-The only thing that recorded what the pipeline actually did, step by step, with context, is your log files.
-https://www.linkedin.com/posts/abdallah-meknas_unpopular-bioinformatics-take-your-logs-share-7523787284060659712-5OVg
-
-Understand it
-
-<!-- ![Do you check soure code?](/pics/photo_2026-11-26_10-32-51.jpg) -->
-
- Error checking
-
-Ejemplos analisis rnaseq empresa, genes control
-
-ejemplos de código: prompt_ "how can I create a GFF file from a BED file with gene start, end and name?"
+**Solution6:** Instead of asking for a ready made figure, use your prompt to list the required steps and 
+the source code in your preferred language (R, python, etc) to produce the figure out of your own data file.
 
 
 
-https://doi.org/10.1038/d41586-023-02980-0
-![Positive impacts AI](/pics/positivesAI.png)
-![Negative impacts AI](/pics/negativesAI.png)
+
+
+
+
+
 
 Como vamos a formar a las siguientes generaciones?
 https://youtu.be/6XYAhOSC6D0?si=O-GLLMdL3oKYrcOh&t=3183
@@ -143,6 +145,10 @@ https://bioinfoperl.blogspot.com/2025/04/uso-aceptable-modelos-lenguaje-llm-iscb
 
 https://lnkd.in/p/eyRP2VHV
 
+### Peer review
+
+https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
+![Use of LLMs in peer review](/pics/1795088332367.jpeg)
 
 
 
@@ -211,7 +217,7 @@ Web-based -> record URLs of all Web session
 Puche RJ (2026) IA removed the easy parts of bioinfo. LinkedIn, https://www.linkedin.com/posts/rafael-j-puche-q-61a6162b_bioinformaertica-inteligenciaartificial-genaejmica-share-7521042384009367552-vsR3/
 
 
-[^1] CSIC (2026)Decálogo IA. https://www.csic.es/es/decalogo-ia
+[^1] CSIC (2026) Decálogo IA. https://www.csic.es/es/decalogo-ia
 
 [^2] Plaza Navas MAnge (2026) La Inteligencia Artificial en el CSIC: Decálogo y Estrategia, dos documentos para una ciencia responsable. Enredadera: revista de la Red de Bibliotecas y Archivos del CSIC 43:21-25, https://doi.org/10.20350/digitalCSIC/18528
 
@@ -221,7 +227,6 @@ Puche RJ (2026) IA removed the easy parts of bioinfo. LinkedIn, https://www.link
 
 [^5] Directorate-General for Research and Innovation (2026) Living guidelines on the responsible use of generative AI in research. https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf
 
-Instituto de Biología Evolutiva (2025) Copilot, https://wiki-ibe.csic.es/es/Informatica/copilot
 
 https://adia.udl.cat/ca/com-fer-anar-la-ia/professorat/normativa/
 
@@ -234,5 +239,10 @@ https://www.exeter.ac.uk/about/strategies/enabling-ai/ai-for-researchers/
 https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta
 https://butlerscientifics.com/blog/paradoja-abundancia-intelectual-inteligencia-artificial
 https://laadministracionaldia.inap.es/noticia.asp?id=1521047
+
+https://doi.org/10.1038/d41586-023-02980-0
+![Positive impacts AI](/pics/positivesAI.png)
+![Negative impacts AI](/pics/negativesAI.png)
+
 
 -->
