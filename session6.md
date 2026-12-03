@@ -87,22 +87,22 @@ requirements by universities for Phd students and plagarism?"
 
 Probably the most important sentence I have for you is: 
 
-> Check everything you get from a generative AI; you can use AI/agents for that, but you must use your own judgement.
+> Check everything you get from a generative AI; use your judgement and AI/agents for that
+
+IA is changing the way we do research, 
+and more than ever your role is to verify and validate the output of your projects.
+For instance, in bioinformatics we are now spending less time writing code and more time verifying it [^7][^8]:
+
+![IA automatized half of Bioinformatics](/pics/otraMitadTodo.jpeg)
 
 
 
-
-## Peer review
+### Peer review
 
 https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
 ![Use of LLMs in peer review](/pics/1795088332367.jpeg)
 
 ## Bioinformatics
-
-IA removed the easy parts of bioinfo...
-https://www.linkedin.com/posts/rafael-j-puche-q-61a6162b_bioinformaertica-inteligenciaartificial-genaejmica-share-7521042384009367552-vsR3
-
-![IA automatized half of Bioinformatics](/pics/otraMitadTodo.jpeg)
 
 Unpopular bioinformatics take: your logs are now worth more than your code.
 
@@ -194,7 +194,17 @@ Web-based -> record URLs of all Web session
 
 [^6]: Cerquides J (2026) Herramientas de IA para la Ciencia en el CSIC. Digital.CSIC, http://doi.org/10.20350/DIGITALCSIC/29019
 
+[^7]: Puche RJ (2026) IA removed the easy parts of bioinfo. LinkedIn, https://www.linkedin.com/posts/rafael-j-puche-q-61a6162b_bioinformaertica-inteligenciaartificial-genaejmica-share-7521042384009367552-vsR3/
+
+[^8]: Meknas A (2026) Unpopular bioinformatics take: your logs are now worth more than your code. LinkedIn, https://www.linkedin.com/posts/abdallah-meknas_unpopular-bioinformatics-take-your-logs-share-7523787284060659712-5OVg
+
+
+
 <!--
+[^8]: Akbashev A (2026) The era of AI-written, AI-peer-reviewed papers. https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
+
+
+
 [^1] CSIC (2026)Decálogo IA. https://www.csic.es/es/decalogo-ia
 
 [^2] Plaza Navas MAnge (2026) La Inteligencia Artificial en el CSIC: Decálogo y Estrategia, dos documentos para una ciencia responsable. Enredadera: revista de la Red de Bibliotecas y Archivos del CSIC 43:21-25, https://doi.org/10.20350/digitalCSIC/18528
