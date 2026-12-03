@@ -116,7 +116,8 @@ but otherwise the plots had the right shapes, the right sample names, and plausi
 In other words, these reports were black boxes that we had to verify ourselves.
 It is the same with AI: you have to check everything it produces, 
 and you have to, to some extent, understand the code and plots it generates.
-I say "to some extent" because not even bioinformaticians check every line of code [^5]:
+
+I said "to some extent" because not even bioinformaticians check every line of code [^5]:
 
 ![Do you check soure code?](/pics/photo_2026-11-26_10-32-51.jpg)
 
