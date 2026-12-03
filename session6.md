@@ -89,13 +89,16 @@ Probably the most important sentence I have for you is:
 
 > Check everything you get from a generative AI; use your judgement and AI/agents for that
 
-IA is changing the way we do research, 
-and more than ever your role is to verify and validate the output of your projects.
-For instance, in bioinformatics we are now spending less time writing code and more time verifying it [^7][^8]:
+IA is changing the way we do research. From the reactive phase in the early ChatGPT days, 
+we are now in a phase where we are learning to integrate AI tools to support our work
+and survive the FOMO (fear of missing out) of the AI revolution [^7]:
 
-![IA automatized half of Bioinformatics](/pics/otraMitadTodo.jpeg)
+![TurnItIn](/pics/reactive-integration.png)
 
+More than ever our role is to verify and validate the outputs in our projects.
+For instance, in bioinformatics we are now spending less time writing code and more time verifying it [^8][^9]:
 
+![Bioinformatics after AI](/pics/beforeAfter.png)
 
 ### Peer review
 
@@ -114,11 +117,11 @@ You can verify by staring at the output. It takes forever, and you will still mi
 The only thing that recorded what the pipeline actually did, step by step, with context, is your log files.
 https://www.linkedin.com/posts/abdallah-meknas_unpopular-bioinformatics-take-your-logs-share-7523787284060659712-5OVg
 
-## Understand it
+Understand it
 
-![Do you check soure code?](/pics/photo_2026-11-26_10-32-51.jpg)
+<!-- ![Do you check soure code?](/pics/photo_2026-11-26_10-32-51.jpg) -->
 
-## Error checking
+ Error checking
 
 Ejemplos analisis rnaseq empresa, genes control
 
@@ -194,15 +197,18 @@ Web-based -> record URLs of all Web session
 
 [^6]: Cerquides J (2026) Herramientas de IA para la Ciencia en el CSIC. Digital.CSIC, http://doi.org/10.20350/DIGITALCSIC/29019
 
-[^7]: Puche RJ (2026) IA removed the easy parts of bioinfo. LinkedIn, https://www.linkedin.com/posts/rafael-j-puche-q-61a6162b_bioinformaertica-inteligenciaartificial-genaejmica-share-7521042384009367552-vsR3/
+[^7] TurnItIn (2026) How can AI be used in education? https://www.turnitin.com/resources/topics/ai-in-education
 
-[^8]: Meknas A (2026) Unpopular bioinformatics take: your logs are now worth more than your code. LinkedIn, https://www.linkedin.com/posts/abdallah-meknas_unpopular-bioinformatics-take-your-logs-share-7523787284060659712-5OVg
+[^8]: Boddapati A (2026) The Bioinformatician, Before and After AI. Medium, https://medium.com/@arunbodd/the-bioinformatician-before-and-after-ai-01fa91bdcda2
+
+[^9]: Meknas A (2026) Unpopular bioinformatics take: your logs are now worth more than your code. LinkedIn, https://www.linkedin.com/posts/abdallah-meknas_unpopular-bioinformatics-take-your-logs-share-7523787284060659712-5OVg
 
 
 
 <!--
 [^8]: Akbashev A (2026) The era of AI-written, AI-peer-reviewed papers. https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
 
+Puche RJ (2026) IA removed the easy parts of bioinfo. LinkedIn, https://www.linkedin.com/posts/rafael-j-puche-q-61a6162b_bioinformaertica-inteligenciaartificial-genaejmica-share-7521042384009367552-vsR3/
 
 
 [^1] CSIC (2026)Decálogo IA. https://www.csic.es/es/decalogo-ia
