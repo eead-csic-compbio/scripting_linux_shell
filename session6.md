@@ -158,12 +158,14 @@ which I guess will change over time:
 You can also ask the AI to provide a list of references and then check them with Google Scholar. 
 You can also prompt it to produce a python script to check the URLs/DOIs of the references it provides.
 
-**Solution7:** More generally, be the first critic of your own work [^18]. Use AI to check your work and writing.
+**Solution7:** When writing and submitting a manuscript check and comply with the AI policies of your target journal.
+
+**Solution8:** Be the first critic of your own work [^18]. Use AI to check your work.
 The more complex the project, the more AI tokens and power will be consumed, and testing should scale proportionally.
 Allocate enough time to read the output; apparently we can't read more than 200-500 lines of code per hour.
 AI models often ignore explicit requests and take shortcuts, so you have to check everything they do.
 
-**Solution8 (advanced):** When orchestrating AI agents to develop complex computational biology protocols
+**Solution9 (advanced):** When orchestrating AI agents to develop complex computational biology protocols
 review frameworks such as https://autoresearch.lol or https://github.com/Srakai/bench-evolve to adopt 
 approaches ensuring than text, code and experiments are validated properly.
 
