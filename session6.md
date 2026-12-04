@@ -176,7 +176,7 @@ or simply paste URLs or citations, that you then use in your prompt to generate 
 You can see an example at https://notebook.google.com/notebook/dfbeef16-cc43-4286-8b14-fed074bc1e8b (in Spanish).
 The main limitation is that you don't have fine control of the graphical layout, and that they all look similar:
 
-<img src="/pics/decalogoAI.png"" alt="decalogo IA CSIC" width="800"/>
+<img src="/pics/decalogoAI.png" alt="decalogo IA CSIC" width="800"/>
 
 
 
