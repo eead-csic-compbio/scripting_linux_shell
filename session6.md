@@ -186,17 +186,17 @@ The main limitation is that you don't have fine control of the graphical layout,
 Q3. When using generative AI in my research:
 
 ```
-[ ] A: I can't trust the accuracy of the text I get from my prompts; my domain knowledge is required to check it
-[ ] B: I can safely research unknown topics and trust the AI   
+[ ] A: I can't trust the accuracy of the output of prompts; domain knowledge is required to check it
+[ ] B: I can safely research unknown topics
 [ ] C: AI can replace my expert judgement
 ```
 
-Q4. AI can help you write code like a pro and:
+Q4. AI can help you write code like a pro,
 
 ```
 [ ] A: I don't need to understand the programming language
-[ ] B: help me produce reproducible figures and plots that I can fine control
-[ ] C: Checking the produced is optional, not mandatory  
+[ ] B: to make reproducible figures and plots that I can tune
+[ ] C: checking the produced code is optional, not mandatory  
 ```
 
 Q5. When writing a manuscript or thesis with AI assistance:
@@ -211,7 +211,7 @@ Q6. When using AI in a science project:
 
 ```
 [ ] A: I can blame the AI if an error goes unnoticed in published work
-[ ] B: It is the responsability of the people involved to check and correct any AI output
+[ ] B: It is the responsibility of the people involved to check and correct any AI output
 [ ] C: AI cannot be used to check and correct its own output
 ```
 
