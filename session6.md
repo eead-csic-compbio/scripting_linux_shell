@@ -254,7 +254,7 @@ Q7. Using generative AI at university or for research:
 ```
 [ ] A: It's not fair play and it is not approved by professors nor investigators
 [ ] B: It's almost mandatory now but you must disclose and document it properly  
-[ ] C: It's like Google search; you do it every day but don't mention it in your reports 
+[ ] C: It's like Google search; you do it every day but don't mention it in your reports
 ```
 
 
