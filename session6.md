@@ -187,15 +187,37 @@ The main limitation is that you don't have fine control of the graphical layout,
 
 ### Quiz (2)
 
-Q3. sdfsdf
+Q3. When using generative AI in my research:
 
 ```
-[ ] A: I don't need to worry about privacy because I am not at work
-[ ] B: It is safe to paste my code/thesis in Claude
-[ ] C: I can paste private data in a properly-licensed Web-based AI tool
+[ ] A: I can't trust the accuracy of the text I get from my prompts; my domain knowledge is required to check it
+[ ] B: I can safely research unknown topics and trust the AI   
+[ ] C: AI can replace my expert judgement
 ```
 
+Q4. AI can help you write code like a pro and:
 
+```
+[ ] A: I don't need to understand the programming language
+[ ] B: help me produce reproducible figures and plots that I can fine control
+[ ] C: Checking the produced is optional, not mandatory  
+```
+
+Q5. When writing a manuscript or thesis with AI assistance:
+
+```
+[ ] A: I should check, correct and read the references I cite
+[ ] B: I must make sure compliance with the AI policies of my journal/university
+[ ] C: A and B are correct  
+```
+
+Q6. When using AI in a science project:
+
+```
+[ ] A: I can blame the AI if an error goes unnoticed in published work
+[ ] B: It is the responsability of the people involved to check and correct any AI output
+[ ] C: AI cannot be used to check and correct its own output
+```
 
 ## 3 Transparency and reproducibility (what do I have to declare)
 
