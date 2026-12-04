@@ -150,7 +150,7 @@ which I guess will change over time:
 
 > The common ground: grammar checks need no declaration, AI cannot be an author, authors stay fully responsible, and AI must never create or alter experimental data or images.
 
-![journal AI policies](/pics/disclosingPapers.jpeg)
+<img src="/pics/disclosingPapers.jpeg" alt="journal AI policies" width="800"/>
 
 ![Use of LLMs in peer review](/pics/1795088332367.jpeg)
 
