@@ -152,7 +152,7 @@ which I guess will change over time:
 
 <img src="/pics/disclosingPapers.jpeg" alt="journal AI policies" width="700"/>
 
-<img src="/pics/1795088332367.jpeg" alt="Use of LLMs in peer review" width="700"/>
+<img src="/pics/1795088332367.jpeg" alt="Use of LLMs in peer review" width="300"/>
 
 **Solution6:** Always check the references (authors, names, URLs) of papers/resources in response to your prompts.
 You can also ask the AI to provide a list of references and then check them with Google Scholar. 
