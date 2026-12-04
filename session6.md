@@ -4,8 +4,10 @@
   * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
   * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-advanced)
   * [Quiz](#quiz)
+  
 - [2 Ethics (how do I verify what comes back)](#2ethics-how-do-i-verify-what-comes-back)
   * [Generative AI in scientific writing and project design and execution](#generative-ai-in-scientific-writing-and-project-design-and-execution)
+
 - [3 Transparency and reproducibility (what do I have to declare)](#3transparency-and-reproducibilty-what-do-i-have-to-declare)
 
 If I submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
@@ -158,7 +160,9 @@ which I guess will change over time:
 You can also ask the AI to provide a list of references and then check them with Google Scholar. 
 You can also prompt it to produce a python script to check the URLs/DOIs of the references it provides.
 
-**Solution7:** When writing and submitting a manuscript check and comply with the AI policies of your target journal.
+**Solution7:** When writing and submitting a manuscript/thesis check and comply with the AI policies of 
+your target journal/university. See an example
+[here](https://www.exeter.ac.uk/about/strategies/enabling-ai/ai-for-researchers).
 
 **Solution8:** Be the first critic of your own work [^18]. Use AI to check your work.
 The more complex the project, the more AI tokens and power will be consumed, and testing should scale proportionally.
@@ -175,30 +179,11 @@ A powerfull way of summarizing and visualizing information with help from genera
 An easy way to do this is to use Gemini notebook tool at https://notebook.google.com, 
 where you can upload a collection of documents/sources in a Drive (not recommended if private) 
 or simply paste URLs or citations, that you then use in your prompt to generate an infogram of the content.
-You can see an example at https://notebook.google.com/notebook/dfbeef16-cc43-4286-8b14-fed074bc1e8b (in Spanish).
+You can see an example at https://notebook.google.com/notebook/dfbeef16-cc43-4286-8b14-fed074bc1e8b (in Spanish),
+where the source was CSIC'a AI decalogue [^19] [^20].
 The main limitation is that you don't have fine control of the graphical layout, and that they all look similar:
 
 <img src="/pics/decalogoAI.png" alt="decalogo IA CSIC" width="700"/>
-
-
-
-
-Recommendations for researchers:
-
-1. Understand that you remain ultimately responsible for scientific output.
-2. Use generative AI transparently.
-3. Pay particular attention to issues related to privacy, confidentiality and intellectual property rights when sharing sensitive or protected information with AI tools.
-4. Respect applicable national, EU and international legislation. In particular, the output produced by generative AI can be especially sensitive in relation to the protection of intellectual property rights and personal data.
-5. Continuously learn how to use generative AI tools properly to maximise their benefits, including by undertaking training.
-6. Assess critically any potential use of generative AI when evaluating funding proposals or undertaking peer review of research outputs. 
-
- 
-Human accountability is non‑transferable: Accountability for scholarly content, evaluation, and editorial decisions cannot be delegated to AI systems. 
-AI may support, but must not replace, scholarly judgement: AI can assist clarity, efficiency, and exploration, but must not determine conclusions, evaluations, or decisions. 
-Transparency creates trust and confidence: Transparent declaration of AI builds trust and confidence, and removes ambiguity about how AI might have been used. 
-Confidentiality and data protection are mandatory: Manuscripts, peer review reports, and sensitive data must not be shared with unsecured or public AI systems, always in compliance with the applicable local laws. 
-
-
 
 ### Quiz (2)
 
@@ -219,6 +204,20 @@ Save the code
 Web-based -> record URLs of all Web session
 Explica que claude code se añade como autor en commits en repos. 
 
+Recommendations for researchers:
+
+1. Understand that you remain ultimately responsible for scientific output.
+2. Use generative AI transparently.
+3. Pay particular attention to issues related to privacy, confidentiality and intellectual property rights when sharing sensitive or protected information with AI tools.
+4. Respect applicable national, EU and international legislation. In particular, the output produced by generative AI can be especially sensitive in relation to the protection of intellectual property rights and personal data.
+5. Continuously learn how to use generative AI tools properly to maximise their benefits, including by undertaking training.
+6. Assess critically any potential use of generative AI when evaluating funding proposals or undertaking peer review of research outputs. 
+
+ 
+Human accountability is non‑transferable: Accountability for scholarly content, evaluation, and editorial decisions cannot be delegated to AI systems. 
+AI may support, but must not replace, scholarly judgement: AI can assist clarity, efficiency, and exploration, but must not determine conclusions, evaluations, or decisions. 
+Transparency creates trust and confidence: Transparent declaration of AI builds trust and confidence, and removes ambiguity about how AI might have been used. 
+Confidentiality and data protection are mandatory: Manuscripts, peer review reports, and sensitive data must not be shared with unsecured or public AI systems, always in compliance with the applicable local laws. 
 
 
 ## References 
@@ -259,14 +258,12 @@ Explica que claude code se añade como autor en commits en repos.
 
 [^18]: Montoliu L (2026) ¡No todo es posible en la ciencia! El papel fundamental de la ética en la investigación, https://www.youtube.com/watch?v=6XYAhOSC6D0&t=3183s
 
+[^19] CSIC (2026) Decálogo IA. https://www.csic.es/es/decalogo-ia
+
+[^20] Plaza Navas MA (2026) La Inteligencia Artificial en el CSIC: Decálogo y Estrategia, dos documentos para una ciencia responsable. Enredadera: revista de la Red de Bibliotecas y Archivos del CSIC 43:21-25, https://doi.org/10.20350/digitalCSIC/18528
+
 
 <!--
-
-
-
-[^1] CSIC (2026) Decálogo IA. https://www.csic.es/es/decalogo-ia
-
-[^2] Plaza Navas MAnge (2026) La Inteligencia Artificial en el CSIC: Decálogo y Estrategia, dos documentos para una ciencia responsable. Enredadera: revista de la Red de Bibliotecas y Archivos del CSIC 43:21-25, https://doi.org/10.20350/digitalCSIC/18528
 
 [^3] Zyphur MJ (2026) Responsible AI in Academic Research: A Competency Framework for Research Training. Instats Policy Series. https://doi.org/10.61700/t31oy23grr
 
@@ -275,9 +272,8 @@ Explica que claude code se añade como autor en commits en repos.
 [^5] Directorate-General for Research and Innovation (2026) Living guidelines on the responsible use of generative AI in research. https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf
 
 
-https://adia.udl.cat/ca/com-fer-anar-la-ia/professorat/normativa/
 
-https://www.exeter.ac.uk/about/strategies/enabling-ai/ai-for-researchers/
+
 -->
 
 
@@ -296,8 +292,5 @@ https://www.vktr.com/digital-workplace/my-phd-took-years-now-ai-can-do-parts-of-
 
 https://doi.org/10.1073/pnas.2611349123
 ![SCIMUSE: generating interesting scientific ideas using knowledge graphs and LLMs](/pics/pnas.2611349123fig01.jpg)
-
-
-![Generative AI policies in journals](/pics/disclosingPapers.jpeg)
 
 -->
