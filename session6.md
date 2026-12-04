@@ -1,10 +1,11 @@
 # Appendix: responsible use of generative AI in your research
 
 - [1 Privacy (what can I safely paste)](#1privacy-what-can-i-safely-paste)
-    * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
-    * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-advanced)
-    * [Quiz](#quiz)
+  * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
+  * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-advanced)
+  * [Quiz](#quiz)
 - [2 Ethics (how do I verify what comes back)](#2ethics-how-do-i-verify-what-comes-back)
+  * [Generative AI in scientific writing and project design and execution](#generative-ai-in-scientific-writing-and-project-design-and-execution)
 - [3 Transparency and reproducibility (what do I have to declare)](#3transparency-and-reproducibilty-what-do-i-have-to-declare)
 
 If I submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
@@ -85,9 +86,9 @@ acceptable policies in scientific journals,
 requirements by universities for Phd students and plagarism?"
 -->
 
-Probably the most important sentence of this document: 
+Probably the most important sentence of this document would be: 
 
-> Check everything you get from generative AI; use your judgement and AI/agents for that
+> Check everything you get from generative AI; use your expert judgement and AI/agents for that
 
 IA is changing the way we do research. From the reactive phase in the early ChatGPT days, 
 we are now in a phase where we are learning to integrate AI tools to support our work
@@ -129,6 +130,8 @@ coordinates are 0-based [^10]. See also **Solution2**.
 the source code in your preferred language (R, python, etc) to produce the figure out of your own data file. 
 This can also be done for diagrams based on your own sketches [^11].
 This ensures reproducibility and allow you to customize and own your figures.
+
+### Generative AI in scientific writing and project design and execution
 
 However, the most popular use of generative AI in research is probably to help during the edition of scientific texts 
 and, more recently, to help researchers design and run end-to-end projects by distillation of the literature 
