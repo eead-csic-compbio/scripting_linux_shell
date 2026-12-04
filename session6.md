@@ -143,11 +143,12 @@ While this is very promising, it is also a source of ethical concerns.
 The more we rely on AI to produce scientific content, the more we have to invest in checking and verifying it, 
 otherwise we would be producing AI slop [^14]. 
 
-Moreover, journals, publishers and societies now have policies in place for the use of generative AI in research
-[^15] [^16] [^17]:
+Reviewers, journals, publishers and societies are adapting to the revolution and 
+now have policies in place for the use of generative AI in research [^15] [^16] [^17], 
+which I guess will change over time:
 
-![Generative AI policies in journals](/pics/disclosingPapers.jpeg)
-
+![journal AI policies](/pics/disclosingPapers.jpeg)
+s
 ![Use of LLMs in peer review](/pics/1795088332367.jpeg)
 
 
@@ -243,7 +244,7 @@ Web-based -> record URLs of all Web session
 
 [^14]: Nemeroff A (2025) What is AI slop? A technologist explains this new and largely unwelcome form of online content. The Conversation, https://doi.org/10.64628/AAI.vg5aacrmc
 
-[^15]: Grasso S (2026) Generative AI policies for journals: Elsevier vs Wiley vs SAGE. LinkedIn, https://www.linkedin.com/pulse/generative-ai-policies-journals-elsevier-vs-wiley-vs-grasso
+[^15]: Grasso S (2026) Generative AI policies for journals: Elsevier vs Wiley vs SAGE. LinkedIn, https://www.linkedin.com/posts/grassosalvatore_researchintegrity-academicpublishing-generativeai-share-7533807598131679232-un4l
 
 [^16]: Akbashev A (2026) The era of AI-written, AI-peer-reviewed papers. LinkedIn, https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
 
@@ -289,5 +290,7 @@ https://www.vktr.com/digital-workplace/my-phd-took-years-now-ai-can-do-parts-of-
 https://doi.org/10.1073/pnas.2611349123
 ![SCIMUSE: generating interesting scientific ideas using knowledge graphs and LLMs](/pics/pnas.2611349123fig01.jpg)
 
+
+![Generative AI policies in journals](/pics/disclosingPapers.jpeg)
 
 -->
