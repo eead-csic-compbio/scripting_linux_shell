@@ -9,7 +9,7 @@
   * [Generative AI in scientific writing and project design and execution](#generative-ai-in-scientific-writing-and-project-design-and-execution)
   * [Quiz (2)](#quiz-2)
 
-- [3 Transparency and reproducibility (what do I have to declare)](#3-transparency-and-reproducibilty-what-do-i-have-to-declare)
+- [3 Transparency and reproducibility (what do I have to declare)](#3-transparency-and-reproducibility-what-do-i-have-to-declare)
   * [Quiz (3)](#quiz-3)
 
 
