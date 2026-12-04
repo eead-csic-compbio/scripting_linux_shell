@@ -137,7 +137,7 @@ However, the most popular use of generative AI in research is probably to help d
 and, more recently, to help researchers design and run end-to-end projects by distillation of the literature 
 and job orchestration with agents [^12][^13]:
 
-![PaperOrchestra](/pics/paperOrchestra.jpg)
+<img src="/pics/paperOrchestra.jpg" alt="PaperOrchestra" width="700"/>
 
 While this is very promising, it is also a source of ethical concerns.
 The more we rely on AI to produce scientific content, the more we have to invest in checking and verifying it, 
@@ -150,7 +150,7 @@ which I guess will change over time:
 
 > The common ground: grammar checks need no declaration, AI cannot be an author, authors stay fully responsible, and AI must never create or alter experimental data or images.
 
-<img src="/pics/disclosingPapers.jpeg" alt="journal AI policies" width="800"/>
+<img src="/pics/disclosingPapers.jpeg" alt="journal AI policies" width="700"/>
 
 ![Use of LLMs in peer review](/pics/1795088332367.jpeg)
 
@@ -176,7 +176,7 @@ or simply paste URLs or citations, that you then use in your prompt to generate 
 You can see an example at https://notebook.google.com/notebook/dfbeef16-cc43-4286-8b14-fed074bc1e8b (in Spanish).
 The main limitation is that you don't have fine control of the graphical layout, and that they all look similar:
 
-<img src="/pics/decalogoAI.png" alt="decalogo IA CSIC" width="800"/>
+<img src="/pics/decalogoAI.png" alt="decalogo IA CSIC" width="700"/>
 
 
 
