@@ -3,12 +3,16 @@
 - [1 Privacy (what can I safely paste)](#1privacy-what-can-i-safely-paste)
   * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
   * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-advanced)
-  * [Quiz](#quiz)
+  * [Quiz (1)](#quiz1)
   
 - [2 Ethics (how do I verify what comes back)](#2ethics-how-do-i-verify-what-comes-back)
   * [Generative AI in scientific writing and project design and execution](#generative-ai-in-scientific-writing-and-project-design-and-execution)
+  * [Quiz (2)](#quiz2)
 
 - [3 Transparency and reproducibility (what do I have to declare)](#3transparency-and-reproducibilty-what-do-i-have-to-declare)
+  * [Quiz (3)](#quiz3)
+
+
 
 If I submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
 
@@ -144,7 +148,8 @@ and job orchestration with agents [^12][^13]:
 While this is very promising, it is also a source of ethical concerns.
 The more we rely on AI to produce scientific content, the more we have to invest in checking and verifying it, 
 otherwise we would be producing AI slop [^14]. 
-**Writing code, papers and designing experiments might be easy; ideas, error correction and validation remain expensive.**
+Writing code, papers and designing experiments might be easy; 
+ideas, error correction and validation by humans in the loop remain **expensive**.
 
 Reviewers, journals, publishers and societies are adapting to the revolution and 
 now have policies in place for the use of generative AI in research [^15] [^16] [^17], 
@@ -221,25 +226,36 @@ Q6. When using AI in a science project:
 
 ## 3 Transparency and reproducibility (what do I have to declare)
 
+Everyone if trying to adapt to the Ai revolution and institutions and publishers are 
+publishing guidelines and recommendations for researchers, usually at a lower pace than
+the AI revolution itself [^19] [^21] [^22] [^23]:
 
-Save the code
-Web-based -> record URLs of all Web session
-Explica que claude code se añade como autor en commits en repos. 
+> Five years into the modern AI era, the phrase "responsible AI use" is in every funder policy, every publisher policy, every institutional policy, and every competency framework. The phrase is not in serious dispute. Its operational meaning is.
 
-Recommendations for researchers:
+My own take is summarized in the following points:
 
-1. Understand that you remain ultimately responsible for scientific output.
-2. Use generative AI transparently.
-3. Pay particular attention to issues related to privacy, confidentiality and intellectual property rights when sharing sensitive or protected information with AI tools.
-4. Respect applicable national, EU and international legislation. In particular, the output produced by generative AI can be especially sensitive in relation to the protection of intellectual property rights and personal data.
-5. Continuously learn how to use generative AI tools properly to maximise their benefits, including by undertaking training.
-6. Assess critically any potential use of generative AI when evaluating funding proposals or undertaking peer review of research outputs. 
+* You are responsible for your science
+* AI may support, but cannot replace, scholarly judgement
+* Keep learning and adopting generative AI tools to maximise their benefits
+* Transparent declaration of AI builds trust and confidence
+* Understand and mitigate sources of AI bias: sampling, historical, etc [^24]
+* Make sure confidential data and contents are protected
 
- 
-Human accountability is non‑transferable: Accountability for scholarly content, evaluation, and editorial decisions cannot be delegated to AI systems. 
-AI may support, but must not replace, scholarly judgement: AI can assist clarity, efficiency, and exploration, but must not determine conclusions, evaluations, or decisions. 
-Transparency creates trust and confidence: Transparent declaration of AI builds trust and confidence, and removes ambiguity about how AI might have been used. 
-Confidentiality and data protection are mandatory: Manuscripts, peer review reports, and sensitive data must not be shared with unsecured or public AI systems, always in compliance with the applicable local laws. 
+**Solution10:** Export and record URLs, as well as any code, of Web sessions with generative AI tools 
+so that you can trace back your reasoning and relevant sources, and reproduce analyses.
+
+**Solution11:** When using AI in your code explicitly mention that in commits/comments. Se also **Solution7**.
+
+
+### Quiz (3)
+
+Q7. Using generative AI at university or for research:
+
+```
+[ ] A: It's not fair play and it is not approved by professors nor investigators
+[ ] B: It's almost mandatory now but you must disclose and document it properly  
+[ ] C: It's like Google search; you do it every day but don't mention it in your reports 
+```
 
 
 ## References 
@@ -284,35 +300,11 @@ Confidentiality and data protection are mandatory: Manuscripts, peer review repo
 
 [^20]: Plaza Navas MA (2026) La Inteligencia Artificial en el CSIC: Decálogo y Estrategia, dos documentos para una ciencia responsable. Enredadera: revista de la Red de Bibliotecas y Archivos del CSIC 43:21-25, https://doi.org/10.20350/digitalCSIC/18528
 
+[^21]: Zyphur MJ (2026) Responsible AI in Academic Research: A Competency Framework for Research Training. Instats Policy Series. https://doi.org/10.61700/t31oy23grr
 
-<!--
+[^22]: Directorate-General for Research and Innovation (2026) Living guidelines on the responsible use of generative AI in research. https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf
 
-[^3] Zyphur MJ (2026) Responsible AI in Academic Research: A Competency Framework for Research Training. Instats Policy Series. https://doi.org/10.61700/t31oy23grr
+[^23]: SprigerNature (2026) AI guidance for researchers, editors and reviewers. https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers
 
-[^4] SprigerNature (2026) AI guidance for researchers, editors and reviewers. https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers
+[^24]: Denis (2026) Responsible AI in Research: A Practical Guide for Researchers and Academic Institutions, https://ai4redu.com/responsible-ai-in-research-practical-guide
 
-[^5] Directorate-General for Research and Innovation (2026) Living guidelines on the responsible use of generative AI in research. https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf
-
-
-
-
--->
-
-
-
-<!--
-https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta
-https://butlerscientifics.com/blog/paradoja-abundancia-intelectual-inteligencia-artificial
-https://laadministracionaldia.inap.es/noticia.asp?id=1521047
-
-https://doi.org/10.1038/d41586-023-02980-0
-![Positive impacts AI](/pics/positivesAI.png)
-![Negative impacts AI](/pics/negativesAI.png)
-
-https://www.vktr.com/digital-workplace/my-phd-took-years-now-ai-can-do-parts-of-my-job-in-hours/
-![AI in research](/pics/AI-in-Scientific-Research.png)
-
-https://doi.org/10.1073/pnas.2611349123
-![SCIMUSE: generating interesting scientific ideas using knowledge graphs and LLMs](/pics/pnas.2611349123fig01.jpg)
-
--->
