@@ -142,37 +142,41 @@ and job orchestration with agents [^12][^13]:
 While this is very promising, it is also a source of ethical concerns.
 The more we rely on AI to produce scientific content, the more we have to invest in checking and verifying it, 
 otherwise we would be producing AI slop [^14]. 
+**Writing code, papers and designing experiments might be easy; ideas, error correction and validation remain expensive.**
 
 Reviewers, journals, publishers and societies are adapting to the revolution and 
 now have policies in place for the use of generative AI in research [^15] [^16] [^17], 
-which I guess will change over time:
+which I guess will change over time: 
+
+> The common ground: grammar checks need no declaration, AI cannot be an author, authors stay fully responsible, and AI must never create or alter experimental data or images.
 
 ![journal AI policies](/pics/disclosingPapers.jpeg)
 
 ![Use of LLMs in peer review](/pics/1795088332367.jpeg)
 
-
-**Solution5:** Always check the references (authors, names, URLs) of papers/resources in response to your prompts.
-
+**Solution6:** Always check the references (authors, names, URLs) of papers/resources in response to your prompts.
+You can also ask the AI to provide a list of references and then check them with Google Scholar. 
+You can also prompt it to produce a python script to check the URLs/DOIs of the references it provides.
 
 **Solution7:** More generally, be the first critic of your own work [^18]. Use AI to check your work and writing.
+The more complex the project, the more AI tokens and power will be consumed, and testing should scale proportionally.
+Allocate enough time to read the output; apparently we can't read more than 200-500 lines of code per hour.
+AI models often ignore explicit requests and take shortcuts, so you have to check everything they do.
 
-The more complex the project, the more AI tokens and power will be
-consumed, and testing will scale proportionally, 
-Tianyuan Liu 
-do, pero con límites: consumen tokens, directorios independientes para agentes en paralelo (PR posterior), 
-tests CI deben crecer al aumentar el número de agentes. Debes revisar siempre lo que hacen (no podemos leer más de 200-500l de código/h), a veces hacen cosas raras o se saltan especificaciones. Además, en su experiencia los agentes desperdician cores en clusters porque no saben cómo calcular cuántos necesitan. Menciona https://autoresearch.lol como inspiración para BenchEvolve como protocolo para validar desarrollo de herramientas en biología. Explica que claude code se añade como autor en commits en repos. Ya no usa skills porque con Opus 4.5 ya no los necesita. Modelos OS locales le parece que van como 1 año atrasados, pero valen para muchas tareas. Concluye que con agentes de código es fácil y barato escribir código y diseñar experimentos, lo caro y laborioso sigue siendo tener las ideas, validar y corregir el código y ejecutar los experimentos de validación.
+**Solution8 (advanced):** When orchestrating AI agents to develop complex computational biology protocols
+review frameworks such as https://autoresearch.lol or https://github.com/Srakai/bench-evolve to adopt 
+approaches ensuring than text, code and experiments are validated properly.
 
-The common ground: grammar checks need no declaration, AI cannot be an author, authors stay fully responsible, and AI must never create or alter experimental data or images.
+### [HOWTO] make infograms from a collection of public documents
 
+A powerfull way of summarizing and visualizing information with help from generative AI are infograms.
+An easy way to do this is to use Gemini notebook tool at https://notebook.google.com, 
+where you can upload a collection of documents/sources in a Drive (not recommended if private) 
+or simply paste URLs or citations, that you then use in your prompt to generate an infogram of the content.
+You can see an example at https://notebook.google.com/notebook/dfbeef16-cc43-4286-8b14-fed074bc1e8b (in Spanish).
+The main limitation is that you don't have fine control of the graphical layout, and that they all look similar:
 
-
-### [HOWTO] make infograms from a collection of documents
-
-
-Research questions and and writing, peer review
-
-
+<img src="/pics/decalogoAI.png"" alt="decalogo IA CSIC" width="800"/>
 
 
 
@@ -211,6 +215,7 @@ Q3. sdfsdf
 
 Save the code
 Web-based -> record URLs of all Web session
+Explica que claude code se añade como autor en commits en repos. 
 
 
 
