@@ -5,7 +5,7 @@
     * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-advanced)
     * [Quiz](#quiz)
 - [2 Ethics (how do I verify what comes back)](#2ethics-how-do-i-verify-what-comes-back)
-- [3 Transparency and reproducibility (what do I have to declare)](#3transparency-what-do-i-have-to-declare)
+- [3 Transparency and reproducibility (what do I have to declare)](#3transparency-and-reproducibilty-what-do-i-have-to-declare)
 
 If I submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
 
@@ -54,9 +54,9 @@ There is also a support group at https://saco.csic.es/call/c6hdd8f7
 
 * **Blablador** from Forschungszentrum Jülich offers larger models and also some bioinformatics-specific one: 
 https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access . 
-There is a tutorial in Spanish at https://saco.csic.es/s/RaQYmjgEnwNGXtS?dir=/&editing=false&openfile=true
+There is a tutorial at https://saco.csic.es/s/RaQYmjgEnwNGXtS (in Spanish).
 
-### Quiz
+### Quiz (1)
 
 Q1. While completing a work-related task at home:
 
@@ -85,13 +85,13 @@ acceptable policies in scientific journals,
 requirements by universities for Phd students and plagarism?"
 -->
 
-Probably the most important sentence I have for you is: 
+Probably the most important sentence of this document: 
 
-> Check everything you get from a generative AI; use your judgement and AI/agents for that
+> Check everything you get from generative AI; use your judgement and AI/agents for that
 
 IA is changing the way we do research. From the reactive phase in the early ChatGPT days, 
 we are now in a phase where we are learning to integrate AI tools to support our work
-and survive the FOMO (fear of missing out) of the AI revolution [^7]:
+and survive the fear of missing out of the AI revolution [^7]:
 
 ![TurnItIn](/pics/reactive-integration.png)
 
@@ -119,41 +119,57 @@ and you have to, to some extent, understand the code and plots it generates.
 
 I said "to some extent" because not even bioinformaticians check every line of code [^5]:
 
-![Do you check soure code?](/pics/photo_2026-11-26_10-32-51.jpg)
+![Do you check source code?](/pics/photo_2026-11-26_10-32-51.jpg)
 
 **Solution4:** Use your domain knowledge to check code produced by AI. For instance, 
 if you ask for code to convert a GFF file to BED format, check that the produced genomic 
 coordinates are 0-based [^10]. See also **Solution2**.
 
-**Solution5:** Always check the references (authors, names, URLs) of papers/resources in response to your prompts.
-
-**Solution6:** Instead of asking for a ready made figure, use your prompt to list the required steps and 
+**Solution5:** Instead of asking for a ready made figure, use your prompt to list the required steps and 
 the source code in your preferred language (R, python, etc) to produce the figure out of your own data file. 
 This can also be done for diagrams based on your own sketches [^11].
 This ensures reproducibility and allow you to customize and own your figures.
 
+However, the most popular use of generative AI in research is probably to help during the edition of scientific texts 
+and, more recently, to help researchers design and run end-to-end projects by distillation of the literature 
+and job orchestration with agents [^12][^13]:
 
+![PaperOrchestra](/pics/paperOrchestra.jpg)
 
+While this is very promising, it is also a source of ethical concerns.
+The more we rely on AI to produce scientific content, the more we have to invest in checking and verifying it, 
+otherwise we would be producing AI slop [^14]. 
 
+Moreover, journals, publishers and societies now have policies in place for the use of generative AI in research
+[^15] [^16] [^17]:
 
+![Generative AI policies in journals](/pics/disclosingPapers.jpeg)
 
-
-
-
-Como vamos a formar a las siguientes generaciones?
-https://youtu.be/6XYAhOSC6D0?si=O-GLLMdL3oKYrcOh&t=3183
-
-https://www.vktr.com/digital-workplace/my-phd-took-years-now-ai-can-do-parts-of-my-job-in-hours/
-![AI in research](/pics/AI-in-Scientific-Research.png)
-
-https://bioinfoperl.blogspot.com/2025/04/uso-aceptable-modelos-lenguaje-llm-iscb.html
-
-https://lnkd.in/p/eyRP2VHV
-
-### Peer review
-
-https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
 ![Use of LLMs in peer review](/pics/1795088332367.jpeg)
+
+
+**Solution5:** Always check the references (authors, names, URLs) of papers/resources in response to your prompts.
+
+
+**Solution7:** More generally, be the first critic of your own work [^18]. Use AI to check your work and writing.
+
+The more complex the project, the more AI tokens and power will be
+consumed, and testing will scale proportionally, 
+Tianyuan Liu 
+do, pero con límites: consumen tokens, directorios independientes para agentes en paralelo (PR posterior), 
+tests CI deben crecer al aumentar el número de agentes. Debes revisar siempre lo que hacen (no podemos leer más de 200-500l de código/h), a veces hacen cosas raras o se saltan especificaciones. Además, en su experiencia los agentes desperdician cores en clusters porque no saben cómo calcular cuántos necesitan. Menciona https://autoresearch.lol como inspiración para BenchEvolve como protocolo para validar desarrollo de herramientas en biología. Explica que claude code se añade como autor en commits en repos. Ya no usa skills porque con Opus 4.5 ya no los necesita. Modelos OS locales le parece que van como 1 año atrasados, pero valen para muchas tareas. Concluye que con agentes de código es fácil y barato escribir código y diseñar experimentos, lo caro y laborioso sigue siendo tener las ideas, validar y corregir el código y ejecutar los experimentos de validación.
+
+The common ground: grammar checks need no declaration, AI cannot be an author, authors stay fully responsible, and AI must never create or alter experimental data or images.
+
+
+
+### [HOWTO] make infograms from a collection of documents
+
+
+Research questions and and writing, peer review
+
+
+
 
 
 
@@ -173,13 +189,16 @@ Transparency creates trust and confidence: Transparent declaration of AI builds 
 Confidentiality and data protection are mandatory: Manuscripts, peer review reports, and sensitive data must not be shared with unsecured or public AI systems, always in compliance with the applicable local laws. 
 
 
-### Research questions and and writing
 
-https://doi.org/10.1073/pnas.2611349123
-![SCIMUSE: generating interesting scientific ideas using knowledge graphs and LLMs](/pics/pnas.2611349123fig01.jpg)
+### Quiz (2)
 
-https://www.linkedin.com/posts/charlywargnier_google-just-automated-research-papers-share-7527402522781614080-vEwJ
-![PaperOrchestra](/pics/paperOrchestra.jpg)
+Q3. sdfsdf
+
+```
+[ ] A: I don't need to worry about privacy because I am not at work
+[ ] B: It is safe to paste my code/thesis in Claude
+[ ] C: I can paste private data in a properly-licensed Web-based AI tool
+```
 
 
 
@@ -215,10 +234,23 @@ Web-based -> record URLs of all Web session
 
 [^11]: Aydemir E (2026) From sketch to publication-ready flowchart: how AI tools can bridge the gap. Nature, https://doi.org/10.1038/d41586-026-03513-1
 
-<!--
-[^8]: Akbashev A (2026) The era of AI-written, AI-peer-reviewed papers. https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
+[^12]: Gu X, Krenn M (2026) Generating interesting scientific ideas using knowledge graphs and LLMs: Evaluations with 100 research group leaders, PNAS 123(46):e2611349123, https://doi.org/10.1073/pnas.2611349123 
 
-Puche RJ (2026) IA removed the easy parts of bioinfo. LinkedIn, https://www.linkedin.com/posts/rafael-j-puche-q-61a6162b_bioinformaertica-inteligenciaartificial-genaejmica-share-7521042384009367552-vsR3/
+[^13]: Song Y, Song Y, Pfister T, Yoon J (2026) PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing. In: Proceedings of the 2026 Conference on Machine Learning and Artificial Intelligence, https://proceedings.colm.cc/paper_files/paper/2026/file/6546d4ab1e224ea9625c7c42ad25d6c8-Paper-Conference.pdf
+
+[^14]: Nemeroff A (2025) What is AI slop? A technologist explains this new and largely unwelcome form of online content. The Conversation, https://doi.org/10.64628/AAI.vg5aacrmc
+
+[^15]: Grasso S (2026) Generative AI policies for journals: Elsevier vs Wiley vs SAGE. LinkedIn, https://www.linkedin.com/pulse/generative-ai-policies-journals-elsevier-vs-wiley-vs-grasso
+
+[^16]: Akbashev A (2026) The era of AI-written, AI-peer-reviewed papers. LinkedIn, https://www.linkedin.com/posts/andrew-akbashev_the-era-of-ai-written-ai-peerreviewed-papers-share-7529146177976508416-eApw
+
+[^17]: International Society for Computational Biology (2025) Acceptable Use of Large Language Models Policy, https://www.iscb.org/about-iscb/policy-statements-bylaws-and-legal-documents/acceptable-use-of-large-language-models-policy
+
+[^18]: Montoliu L (2026) ¡No todo es posible en la ciencia! El papel fundamental de la ética en la investigación, https://www.youtube.com/watch?v=6XYAhOSC6D0&t=3183s
+
+
+<!--
+
 
 
 [^1] CSIC (2026) Decálogo IA. https://www.csic.es/es/decalogo-ia
@@ -247,6 +279,12 @@ https://laadministracionaldia.inap.es/noticia.asp?id=1521047
 https://doi.org/10.1038/d41586-023-02980-0
 ![Positive impacts AI](/pics/positivesAI.png)
 ![Negative impacts AI](/pics/negativesAI.png)
+
+https://www.vktr.com/digital-workplace/my-phd-took-years-now-ai-can-do-parts-of-my-job-in-hours/
+![AI in research](/pics/AI-in-Scientific-Research.png)
+
+https://doi.org/10.1073/pnas.2611349123
+![SCIMUSE: generating interesting scientific ideas using knowledge graphs and LLMs](/pics/pnas.2611349123fig01.jpg)
 
 
 -->
