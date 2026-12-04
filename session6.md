@@ -179,8 +179,8 @@ A powerfull way of summarizing and visualizing information with help from genera
 An easy way to do this is to use Gemini notebook tool at https://notebook.google.com, 
 where you can upload a collection of documents/sources in a Drive (not recommended if private) 
 or simply paste URLs or citations, that you then use in your prompt to generate an infogram of the content.
-You can see an example at https://notebook.google.com/notebook/dfbeef16-cc43-4286-8b14-fed074bc1e8b (in Spanish),
-where the source was CSIC'a AI decalogue [^19] [^20].
+You can see an example [here](https://notebook.google.com/notebook/dfbeef16-cc43-4286-8b14-fed074bc1e8b) (in Spanish),
+where the source was CSIC's AI decalogue [^19] [^20].
 The main limitation is that you don't have fine control of the graphical layout, and that they all look similar:
 
 <img src="/pics/decalogoAI.png" alt="decalogo IA CSIC" width="700"/>
@@ -258,9 +258,9 @@ Confidentiality and data protection are mandatory: Manuscripts, peer review repo
 
 [^18]: Montoliu L (2026) ¡No todo es posible en la ciencia! El papel fundamental de la ética en la investigación, https://www.youtube.com/watch?v=6XYAhOSC6D0&t=3183s
 
-[^19] CSIC (2026) Decálogo IA. https://www.csic.es/es/decalogo-ia
+[^19]: CSIC (2026) Decálogo IA. https://www.csic.es/es/decalogo-ia
 
-[^20] Plaza Navas MA (2026) La Inteligencia Artificial en el CSIC: Decálogo y Estrategia, dos documentos para una ciencia responsable. Enredadera: revista de la Red de Bibliotecas y Archivos del CSIC 43:21-25, https://doi.org/10.20350/digitalCSIC/18528
+[^20]: Plaza Navas MA (2026) La Inteligencia Artificial en el CSIC: Decálogo y Estrategia, dos documentos para una ciencia responsable. Enredadera: revista de la Red de Bibliotecas y Archivos del CSIC 43:21-25, https://doi.org/10.20350/digitalCSIC/18528
 
 
 <!--
