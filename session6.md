@@ -83,15 +83,6 @@ Q2. In my research projects:
 
 ## 2 Ethics (how do I verify what comes back)
 
-<!--
-peer review of unpublished manuscripts and thesis chapters, 
-understanding source code, 
-reproducible scripts and analyses, 
-error checking, 
-acceptable policies in scientific journals, 
-requirements by universities for Phd students and plagarism?"
--->
-
 Probably the most important sentence of this document would be: 
 
 > Check everything you get from generative AI; use your expert judgement and AI/agents for that
