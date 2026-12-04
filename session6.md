@@ -148,7 +148,7 @@ now have policies in place for the use of generative AI in research [^15] [^16] 
 which I guess will change over time:
 
 ![journal AI policies](/pics/disclosingPapers.jpeg)
-s
+
 ![Use of LLMs in peer review](/pics/1795088332367.jpeg)
 
 
