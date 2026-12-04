@@ -1,16 +1,16 @@
 # Appendix: responsible use of generative AI in your research
 
-- [1 Privacy (what can I safely paste)](#1privacy-what-can-i-safely-paste)
+- [1 Privacy (what can I safely paste)](#1-privacy-what-can-i-safely-paste)
   * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
   * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-advanced)
-  * [Quiz (1)](#quiz1)
+  * [Quiz (1)](#quiz-1)
   
-- [2 Ethics (how do I verify what comes back)](#2ethics-how-do-i-verify-what-comes-back)
+- [2 Ethics (how do I verify what comes back)](#2-ethics-how-do-i-verify-what-comes-back)
   * [Generative AI in scientific writing and project design and execution](#generative-ai-in-scientific-writing-and-project-design-and-execution)
-  * [Quiz (2)](#quiz2)
+  * [Quiz (2)](#quiz-2)
 
-- [3 Transparency and reproducibility (what do I have to declare)](#3transparency-and-reproducibilty-what-do-i-have-to-declare)
-  * [Quiz (3)](#quiz3)
+- [3 Transparency and reproducibility (what do I have to declare)](#3-transparency-and-reproducibilty-what-do-i-have-to-declare)
+  * [Quiz (3)](#quiz-3)
 
 
 
