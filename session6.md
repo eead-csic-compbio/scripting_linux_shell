@@ -1,5 +1,7 @@
 # Session 6: Responsible use of generative AI in your research
 
+[See slides: [responsibleAIresearch.pdf](./files/responsibleAIresearch.pdf)]
+
 - [1 Privacy (what can I safely paste)](#1-privacy-what-can-i-safely-paste)
   * [HOWTO set up Copilot basic (CSIC)](#howto-set-up-copilot-basic-csic)
   * [HOWTO set up iThenticate (CSIC)](#howto-set-up-ithenticate-csic)
@@ -315,3 +317,4 @@ Q7. Using generative AI at university or for research:
 [^24]: Denis (2026) Responsible AI in Research: A Practical Guide for Researchers and Academic Institutions, https://ai4redu.com/responsible-ai-in-research-practical-guide
 
 [^25]: Eesley C (2026) Advising PhD Students When Everyone Uses AI. https://open.substack.com/pub/ceesley/p/advising-phd-students-when-everyone
+
