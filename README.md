@@ -16,5 +16,6 @@ This is a five-session course for learning the basics of the Linux shell and scr
 |3|Parsing with regular expressions|2h|[session 3](./session3.md)|
 |4|Perl one-liners|2h|[session 4](./session4.md)|
 |5|Advanced scripts|2h|[session 5](./session5.md)|
+|6|Responsible use of generative AI in your research|1h|[session 6](./session6.md)|
 
 We post regularly about these and related bioinformatics topics at the [#!/perl/bioinfo](https://bioinfoperl.blogspot.com) blog, mostly in Spanish.

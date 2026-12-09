@@ -1,4 +1,4 @@
-# Appendix: responsible use of generative AI in your research
+# Session 6: Responsible use of generative AI in your research
 
 - [1 Privacy (what can I safely paste)](#1-privacy-what-can-i-safely-paste)
   * [HOWTO set up Copilot basic (CSIC)](#howto-set-up-copilot-basic-csic)
