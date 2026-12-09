@@ -1,7 +1,8 @@
 # Appendix: responsible use of generative AI in your research
 
 - [1 Privacy (what can I safely paste)](#1-privacy-what-can-i-safely-paste)
-  * [HOWTO set up your own Copilot basic account](#howto-set-up-your-own-copilot-basic-account)
+  * [HOWTO set up Copilot basic (CSIC)](#howto-set-up-copilot-basic-csic)
+  * [HOWTO set up iThenticate (CSIC)](#howto-set-up-ithenticate-csic)
   * [HOWTO run open AI models (advanced)](#howto-run-open-ai-models-advanced)
   * [Quiz (1)](#quiz-1)
   
@@ -39,16 +40,22 @@ In science, some fear a careless user might tip off a scientific rival[^2]:
 **Solution1:** Use a generative AI provider that keeps your data private and does not train on them. 
 For instance, CSIC has an institutional license to Copilot basic [^3].
 
-**Solution2 (advanced):** Don't use real data in your prompts/agents, instead use fake/public data. 
+**Solution2:** Similarly, use institutional plagiarism-detection software before submissions.
+
+**Solution3 (advanced):** Don't use real data in your prompts/agents, instead use fake/public data. 
 Export any produced code and run it locally with your own data.
 
-**Solution3 (advanced):** Use trusted local AI models, as opposed to Web-based ones; 
+**Solution4 (advanced):** Use trusted local AI models, as opposed to Web-based ones; 
 some companies are embracing them and saving money[^4]. 
 Note that some reckon that open models are currently **1yr behind** frontier, commercial ones[^5].
 
-### [HOWTO] set up your own Copilot basic account
+### [HOWTO] set up Copilot basic (CSIC)
 
 If you are CSIC staff follow the steps at <https://wiki-ibe.csic.es/es/Informatica/copilot>
+
+### [HOWTO] set up iThenticate (CSIC)
+
+CSIC staff can register at https://intranet.csic.es/solicitud-usuario-bdatos 
 
 ### [HOWTO] run open AI models (advanced)
 
@@ -128,6 +135,9 @@ the source code in your preferred language (R, python, etc) to produce the figur
 This can also be done for diagrams based on your own sketches [^11].
 This ensures reproducibility and allow you to customize and own your figures.
 
+**Solution6:** For each project, create a (shared) folder where each analysis, table, figure and draft is stored, 
+with a clear mapping from each object to the data and script that produces it.
+
 ### Generative AI in scientific writing and project design and execution
 
 However, the most popular use of generative AI in research is probably to help during the edition of scientific texts 
@@ -152,21 +162,21 @@ which I guess will change over time:
 
 <img src="/pics/1795088332367.jpeg" alt="Use of LLMs in peer review" width="300"/>
 
-**Solution6:** Always check the references (authors, names, URLs) of papers/resources in response to your prompts.
+**Solution7:** Always check the references (authors, names, URLs) of papers/resources in response to your prompts.
 You can also ask the AI to provide a list of references and then check them with Google Scholar. 
 You can also prompt it to produce a python script to check the URLs/DOIs of the references it provides.
 
-**Solution7:** When writing and submitting a manuscript/thesis check and comply with the AI policies of 
+**Solution8:** When writing and submitting a manuscript/thesis check and comply with the AI policies of 
 your target journal/university. See an example
 [here](https://www.exeter.ac.uk/about/strategies/enabling-ai/ai-for-researchers).
 
-**Solution8:** Be the first critic of your own work [^18]. Use AI to check your work.
+**Solution9:** Be the first critic of your own work [^18]. Use AI to check your work.
 The more complex the project, the more AI tokens and power will be consumed, and testing should scale proportionally.
 Allocate enough time to read the output; apparently we can't read more than 200-500 lines of code per hour.
 AI models often ignore explicit requests and take shortcuts, so you have to check everything they do.
 
-**Solution9 (advanced):** When orchestrating AI agents to develop complex computational biology protocols
-review frameworks such as https://autoresearch.lol or https://github.com/Srakai/bench-evolve to adopt 
+**Solution10 (advanced):** When orchestrating AI agents to develop complex computational biology protocols
+review frameworks such as https://autoresearch.lol or https://doi.org/10.1093/bioadv/vbag357 to adopt 
 approaches ensuring than text, code and experiments are validated properly.
 
 ### [HOWTO] make infograms from a collection of public documents
@@ -217,7 +227,7 @@ Q6. When using AI in a science project:
 
 ## 3 Transparency and reproducibility (what do I have to declare)
 
-Everyone if trying to adapt to the Ai revolution and institutions and publishers are 
+Everyone if trying to adapt to the AI revolution and institutions and publishers are 
 publishing guidelines and recommendations for researchers, usually at a lower pace than
 the AI revolution itself [^19] [^21] [^22] [^23]:
 
@@ -227,16 +237,21 @@ My own take is summarized in the following points:
 
 * You are responsible for your science
 * AI may support, but cannot replace, scholarly judgement
-* Keep learning and adopting generative AI tools to maximise their benefits
+* Keep learning and adopting generative AI tools to maximise their benefits on your work
 * Transparent declaration of AI builds trust and confidence
-* Understand and mitigate sources of AI bias: sampling, historical, etc [^24]
+* Understand and mitigate sources of AI bias: sampling, historical ... [^24]
 * Make sure confidential data and contents are protected
 
-**Solution10:** Export and record URLs, as well as any code, of Web sessions with generative AI tools 
+**Solution11:** Export and record URLs, as well as any code, of sessions with Web AI tools 
 so that you can trace back your reasoning and relevant sources, and reproduce analyses.
 
-**Solution11:** When using AI in your code explicitly mention that in commits/comments. Se also **Solution7**.
+**Solution12:** When using AI in your code explicitly mention that in commits/comments (see also **Solution9**).
 
+**Solution13:** When sharing a draft or discussing edits with colleagues/supervisors, explicitly disclose AI. 
+For instance, add a line such as "Claude was used for line editing and the literature search; the framing and analysis are mine".
+Some supervisors ask students to add to any polished draft an half-page memo in your own words, not edited by AI, 
+responding to three questions: what you believe the main finding is, what are you least sure about, 
+and where you disagree with other views, including the supervisor's [^25]. 
 
 ### Quiz (3)
 
@@ -299,3 +314,4 @@ Q7. Using generative AI at university or for research:
 
 [^24]: Denis (2026) Responsible AI in Research: A Practical Guide for Researchers and Academic Institutions, https://ai4redu.com/responsible-ai-in-research-practical-guide
 
+[^25]: Eesley C (2026) Advising PhD Students When Everyone Uses AI. https://open.substack.com/pub/ceesley/p/advising-phd-students-when-everyone
