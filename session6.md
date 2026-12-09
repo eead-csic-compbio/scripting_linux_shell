@@ -66,7 +66,7 @@ Open Code (recomended), Claude Code, Codex or GitHub Copilot.
 We have also connected them successfully to agent pi. 
 There is also a support group at https://saco.csic.es/call/c6hdd8f7
 
-* **Blablador** from Forschungszentrum Jülich offers larger models and also some bioinformatics-specific one: 
+* **Blablador** from Forschungszentrum Jülich offers larger models and also some bioinformatics-specific: 
 https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access . 
 There is a tutorial at https://saco.csic.es/s/RaQYmjgEnwNGXtS (in Spanish).
 
