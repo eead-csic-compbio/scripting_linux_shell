@@ -27,7 +27,7 @@ and in exchange I get a pretty long document that ends with a recommendation:
 
 In the next sections we will revisit these points and the main concerns, with some practical tips and solutions. 
 
-<!--[See slides: [responsibleAIresearch.pdf](./files/responsibleAIresearch.pdf)]-->
+You can also check the slides at <http://hdl.handle.net/10261/452551>
 
 ## 1 Privacy (what can I safely paste)
 
