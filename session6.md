@@ -1,7 +1,6 @@
 # Session 6: Responsible use of generative AI in your research
 
-<!--[See slides: [responsibleAIresearch.pdf](./files/responsibleAIresearch.pdf)]-->
-
+- [Intro](#intro)
 - [1 Privacy (what can I safely paste)](#1-privacy-what-can-i-safely-paste)
   * [HOWTO set up Copilot basic (CSIC)](#howto-set-up-copilot-basic-csic)
   * [HOWTO set up iThenticate (CSIC)](#howto-set-up-ithenticate-csic)
@@ -15,7 +14,7 @@
 - [3 Transparency and reproducibility (what do I have to declare)](#3-transparency-and-reproducibility-what-do-i-have-to-declare)
   * [Quiz (3)](#quiz-3)
 
-
+## Intro
 
 If I submit this [prompt](https://claude.ai/share/d7f15bca-f9db-41fd-9288-c1c2f2125f4f) to Claude Sonnet 5.5:
 
@@ -27,6 +26,8 @@ and in exchange I get a pretty long document that ends with a recommendation:
 ```For a 30-minute slot, I’d structure it around three questions: what can I safely paste, how do I verify what comes back, and what do I have to declare.```
 
 In the next sections we will revisit these points and the main concerns, with some practical tips and solutions. 
+
+<!--[See slides: [responsibleAIresearch.pdf](./files/responsibleAIresearch.pdf)]-->
 
 ## 1 Privacy (what can I safely paste)
 
@@ -71,6 +72,9 @@ There is also a support group at https://saco.csic.es/call/c6hdd8f7
 * **Blablador** from Forschungszentrum Jülich offers larger models and also some bioinformatics-specific: 
 https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access . 
 There is a tutorial at https://saco.csic.es/s/RaQYmjgEnwNGXtS (in Spanish).
+As an example, my colleague Miguel Sevilla re-used the prompt in the Intro with the 
+[GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) model at blablador and 
+obtained the high-quality content you can inspect [here](](./files/responsible-ai-life-sciences-session.md).
 
 ### Quiz (1)
 
