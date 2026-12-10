@@ -1,6 +1,6 @@
 # Session 6: Responsible use of generative AI in your research
 
-[See slides: [responsibleAIresearch.pdf](./files/responsibleAIresearch.pdf)]
+<!--[See slides: [responsibleAIresearch.pdf](./files/responsibleAIresearch.pdf)]-->
 
 - [1 Privacy (what can I safely paste)](#1-privacy-what-can-i-safely-paste)
   * [HOWTO set up Copilot basic (CSIC)](#howto-set-up-copilot-basic-csic)
