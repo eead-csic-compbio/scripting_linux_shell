@@ -74,7 +74,7 @@ https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access .
 There is a tutorial at https://saco.csic.es/s/RaQYmjgEnwNGXtS (in Spanish).
 As an example, my colleague Miguel Sevilla re-used the prompt in the Intro with the 
 [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) model at blablador and 
-obtained the high-quality content you can inspect [here](](./files/responsible-ai-life-sciences-session.md).
+obtained the high-quality content you can inspect [here](./files/responsible-ai-life-sciences-session.md).
 
 ### Quiz (1)
 
